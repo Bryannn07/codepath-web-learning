@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<!-- Code Blocks & Progress Bars -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 03: JavaScript Fundamentals Tutorial | CODEPATH</title>
+  <link rel="stylesheet" href="../../../css/style.css" />
+  <link rel="stylesheet" href="../../../css/tutorial.css" />
+</head>
+<body data-root="../../.." data-page="modules" data-tutorial-module="javascript">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to JavaScript tutorial chapters</a>
+
+  <header id="site-header"></header>
+
+  <section class="tutorial-hero">
+    <div class="container tutorial-hero-grid">
+      <div>
+        <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.55rem;">
+          <img src="../../../assets/images/logos/javascript-logo.svg" alt="JavaScript Logo" width="38" height="38" />
+          <span class="badge badge-btn">Module 03 · Learn Website Functionality</span>
+        </div>
+        <h1 style="font-size:clamp(1.9rem, 3.5vw, 2.65rem); margin-block:0.35rem 0.4rem;" tabindex="-1">
+          JavaScript Fundamentals: Making Websites Think &amp; React
+        </h1>
+        <p style="margin:0 0 1.15rem; color:var(--color-ink-muted); max-width:60ch;">
+          Write clean modern ES6+ JavaScript to manipulate DOM elements, handle user events, store progress in localStorage, and load JSON data.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+          <a class="btn btn-component" href="../../playground/js-playground.html">&lt;/&gt; JS Playground</a>
+          <a class="btn btn-white" href="../../quiz/js-quiz.html">Take JS Quiz →</a>
+        </div>
+      </div>
+      <div class="visual-glass-frame">
+        <img src="../../../assets/images/banners/js-interactivity.jpg" alt="3D pastel glass browser cards with glowing interactive toggles representing JavaScript" width="640" height="360" />
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="container tutorial-layout">
+    <!-- SIDEBAR KIRI -->
+    <aside class="tutorial-sidebar" aria-label="JavaScript chapters navigation">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.45rem;">
+        <strong style="font-family:var(--font-heading);">JS Progress</strong>
+        <span id="sidebar-progress-label" style="font-family:var(--font-mono); font-size:0.76rem; font-weight:700;">0 / 5</span>
+      </div>
+      <div class="progress-track" aria-label="JavaScript module completion">
+        <div class="progress-fill" id="sidebar-progress-fill" style="width:0%;"></div>
+      </div>
+
+      <ol class="sidebar-chapter-list" id="sidebar-chapter-list"></ol>
+
+      <div style="display:flex; flex-direction:column; gap:0.5rem; padding-top:0.75rem; border-top:var(--border-ink);">
+        <a class="btn btn-sm btn-component" href="../../playground/js-playground.html">Practise in Playground</a>
+        <a class="btn btn-sm" href="../../quiz/js-quiz.html">Test Knowledge (10 Qs) →</a>
+        <a class="btn btn-sm btn-white" href="../project/build-website-tutorial.html">Next: Build a Website →</a>
+      </div>
+    </aside>
+
+    <!-- KANDUNGAN UTAMA -->
+    <div class="tutorial-content-stack">
+
+      <section class="infographic-lab" aria-labelledby="js-infographic-heading">
+        <span class="badge badge-success">Interactive Event → DOM Simulator</span>
+        <h2 id="js-infographic-heading" style="font-size:1.45rem; margin-block:0.5rem 0.45rem;">
+          How Events Trigger State Changes &amp; Live DOM Updates
+        </h2>
+        <p style="margin:0 0 1rem; color:var(--color-ink-muted); font-size:0.94rem;">
+          Interactive features follow a clear 3-step loop: listen for a user event, update data in memory, then re-render the affected DOM element. Test the live simulator underneath the diagram:
+        </p>
+
+        <figure style="margin:0 0 1.15rem;">
+          <img
+            src="../../../assets/images/javascript/js-event-loop.svg"
+            alt="Three-step JavaScript flowchart: Step 1 Event Listener, Step 2 State Logic, Step 3 DOM UI Re-render"
+            width="760"
+            height="280"
+            style="width:100%; border-radius:12px;"
+          />
+          <figcaption style="font-size:0.82rem; color:var(--color-ink-subtle); margin-top:0.45rem;">
+            Visual Diagram: The Event-Driven DOM Update Cycle powering quizzes and dashboards.
+          </figcaption>
+        </figure>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:1rem; align-items:stretch;">
+          <div id="js-sim-preview" style="padding:1.1rem; background:#FFFFFF; border:var(--border-ink); border-radius:12px; display:flex; flex-direction:column; justify-content:space-between; gap:0.75rem; transition:background-color 180ms ease;">
+            <div>
+              <span class="badge badge-white" style="margin-bottom:0.35rem;">Live DOM Element</span>
+              <strong style="display:block; font-family:var(--font-heading); font-size:1.25rem;">Learner XP: 0</strong>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+              <button type="button" class="btn btn-sm" id="js-sim-click">+10 XP Event</button>
+              <button type="button" class="btn btn-sm btn-brand" id="js-sim-theme">Cycle Pastel BG</button>
+              <button type="button" class="btn btn-sm btn-white" id="js-sim-reset">Reset</button>
+            </div>
+          </div>
+
+          <div class="code-window">
+            <div class="code-window-bar"><span>Live Event Console</span></div>
+            <pre id="js-sim-log" style="min-height:105px; color:#CAFFBF;">&gt; Ready — click any trigger button on the left!</pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="video-frame-card" aria-labelledby="js-video-heading">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem;">
+          <span class="badge badge-white">Multimedia Video Lesson</span>
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+            <button
+              type="button"
+              class="btn btn-sm"
+              data-video-embed="https://www.youtube-nocookie.com/embed/DHjqpvDnNGE"
+              data-video-caption="JavaScript in 100 Seconds: Variables, Functions & Events"
+              aria-pressed="true"
+            >
+              Video 1: JS Essentials
+            </button>
+            <button
+              type="button"
+              class="btn btn-sm btn-white"
+              data-video-embed="https://www.youtube-nocookie.com/embed/y17RuWkWdn8"
+              data-video-caption="JavaScript DOM Manipulation Crash Walkthrough"
+              aria-pressed="false"
+            >
+              Video 2: DOM Manipulation
+            </button>
+          </div>
+        </div>
+        <h2 id="js-video-heading" style="font-size:1.3rem; margin-block:0.65rem 0.2rem;">
+          <span id="tutorial-video-title">JavaScript in 100 Seconds: Variables, Functions &amp; Events</span>
+        </h2>
+        <div class="video-aspect">
+          <iframe
+            id="tutorial-video-iframe"
+            src="https://www.youtube-nocookie.com/embed/DHjqpvDnNGE"
+            title="JavaScript Tutorial Video Lesson"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <details class="transcript-box">
+          <summary>Read Video Key Summary &amp; Accessible Transcript Notes</summary>
+          <p style="margin:0.65rem 0 0; color:var(--color-ink-muted);">
+            This video summarizes how modern JavaScript uses <code>const</code> and <code>let</code> for block-scoped state, selects elements via <code>document.querySelector()</code>, and attaches event listeners to create responsive, real-time web interfaces without full page reloads.
+          </p>
+        </details>
+      </section>
+
+      <!-- BAB 1 -->
+      <article class="chapter-card" id="js-1">
+        <div class="chapter-header-row">
+          <span class="badge badge-btn">Chapter 01 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~5 min read</span>
+        </div>
+        <h2 class="chapter-title">1. Variables, Data Types &amp; Reusable Functions</h2>
+        <div class="chapter-prose">
+          <p>
+            Modern ES6+ JavaScript uses <code>const</code> by default for values that aren't reassigned, and <code>let</code> for counters or state variables that change over time. Functions encapsulate reusable logic cleanly.
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>basics.js</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-js-1">Copy Code</button>
+          </div>
+          <pre><code id="code-js-1">const platformName = 'CODEPATH';
+let completedLessons = 4;
+
+function calculatePercent(done, total) {
+  return Math.round((done / total) * 100);
+}
+
+console.log(`${platformName} Progress: ${calculatePercent(completedLessons, 20)}%`);</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/js-playground.html?exercise=js-1">Try in JS Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="js-1">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 2 -->
+      <article class="chapter-card" id="js-2">
+        <div class="chapter-header-row">
+          <span class="badge badge-btn">Chapter 02 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~6 min read</span>
+        </div>
+        <h2 class="chapter-title">2. Selecting &amp; Safely Updating the DOM</h2>
+        <div class="chapter-prose">
+          <p>
+            <code>document.querySelector()</code> finds any element using standard CSS selectors. Prefer updating text with <code>textContent</code> (rather than injecting raw <code>innerHTML</code> from untrusted strings) to prevent Cross-Site Scripting (XSS) bugs!
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>dom-update.js</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-js-2">Copy Code</button>
+          </div>
+          <pre><code id="code-js-2">const greeting = document.querySelector('#welcome-banner');
+const badge = document.querySelector('.status-pill');
+
+greeting.textContent = 'Welcome back, Bryan!';
+badge.classList.add('is-active');</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/js-playground.html?exercise=js-2">Try in JS Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="js-2">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 3 -->
+      <article class="chapter-card" id="js-3">
+        <div class="chapter-header-row">
+          <span class="badge badge-btn">Chapter 03 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~6 min read</span>
+        </div>
+        <h2 class="chapter-title">3. Event Listeners &amp; Micro-Interactions</h2>
+        <div class="chapter-prose">
+          <p>
+            <code>addEventListener()</code> decouples your HTML markup from JavaScript behavior. When attaching events to native <code>&lt;button&gt;</code> elements, browsers automatically fire your click handler on mouse click, touch tap, <kbd>Enter</kbd>, and <kbd>Space</kbd>!
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>events.js</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-js-3">Copy Code</button>
+          </div>
+          <pre><code id="code-js-3">const toggleBtn = document.querySelector('#lamp-switch');
+
+toggleBtn.addEventListener('click', () =&gt; {
+  const isLit = document.body.classList.toggle('lamp-on');
+  toggleBtn.setAttribute('aria-pressed', String(isLit));
+});</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/js-playground.html?exercise=js-3">Try in JS Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="js-3">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 4 -->
+      <article class="chapter-card" id="js-4">
+        <div class="chapter-header-row">
+          <span class="badge badge-btn">Chapter 04 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~6 min read</span>
+        </div>
+        <h2 class="chapter-title">4. Arrays, Objects &amp; Persisting State in localStorage</h2>
+        <div class="chapter-prose">
+          <p>
+            Normally variables reset when a user refreshes the tab. Using <code>JSON.stringify()</code> and <code>JSON.parse()</code> with <code>localStorage</code> lets client-side web apps remember completed lessons, user profiles, and quiz scores across visits!
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>storage.js</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-js-4">Copy Code</button>
+          </div>
+          <pre><code id="code-js-4">const progress = { completed: ['html-1', 'css-1'], bestQuiz: 90 };
+
+// Save object as a JSON string
+localStorage.setItem('student_progress', JSON.stringify(progress));
+
+// Read it back safely
+const saved = JSON.parse(localStorage.getItem('student_progress') || '{}');
+console.log(saved.bestQuiz); // 90</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/js-playground.html?exercise=js-4">Try in JS Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="js-4">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 5 -->
+      <article class="chapter-card" id="js-5">
+        <div class="chapter-header-row">
+          <span class="badge badge-btn">Chapter 05 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~6 min read</span>
+        </div>
+        <h2 class="chapter-title">5. Fetch API, JSON Files &amp; Async/Await</h2>
+        <div class="chapter-prose">
+          <p>
+            Modern websites load external data (like quiz question banks in <code>data/html-questions.json</code>) asynchronously using <code>async / await</code> and <code>fetch()</code>, wrapping network calls in <code>try / catch</code> so errors degrade gracefully.
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>fetch-quiz.js</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-js-5">Copy Code</button>
+          </div>
+          <pre><code id="code-js-5">async function loadQuizQuestions() {
+  try {
+    const response = await fetch('../../data/html-questions.json');
+    if (!response.ok) throw new Error('Failed to load JSON');
+    const questions = await response.json();
+    console.log(`Loaded ${questions.length} questions!`);
+  } catch (err) {
+    console.warn('Using offline fallback dataset:', err.message);
+  }
+}</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+            <a class="btn btn-sm btn-component" href="../../quiz/js-quiz.html">Take JavaScript Quiz →</a>
+            <a class="btn btn-sm btn-success" href="../project/build-website-tutorial.html">Final Module: Build a Website →</a>
+          </div>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="js-5">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="../../../js/main.js"></script>
+  <script src="../../../js/tutorial.js"></script>
+</body>
+</html>
+

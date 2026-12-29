@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!-- Mentori Sidebar Shell -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Live Code Playground | CODEPATH</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/playground.css" />
+  <link rel="stylesheet" href="../../css/workspace-shell.css" />
+</head>
+<body data-shell="mentori" data-root="../.." data-page="playground" data-pg-module="js">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to live code editor</a>
+
+  <div class="mentori-shell">
+    <header id="mentori-mobile-bar"></header>
+    <aside id="mentori-sidebar"></aside>
+
+    <main id="main-content" class="mentori-workspace">
+      <div class="mentori-banner" role="status">
+        <div class="mentori-banner-text">
+          <strong>Interactive Coding Sandbox · JavaScript ES6 Focus</strong>
+          <span>Test DOM events, variables, and live <code>console.log()</code> output safely in the sandbox.</span>
+        </div>
+        <button type="button" class="mentori-banner-close" data-dismiss-banner="pg_tip" aria-label="Dismiss tip banner">✕</button>
+      </div>
+
+      <div class="mentori-page-header">
+        <div>
+          <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.2rem;">
+            <img src="../../assets/images/logos/javascript-logo.svg" alt="JavaScript Logo" width="28" height="28" />
+            <span class="badge badge-component">Live Sandbox</span>
+          </div>
+          <h1 class="mentori-page-title" tabindex="-1">JavaScript Live Code Playground</h1>
+          <p class="mentori-page-sub">
+            Write real JavaScript logic, trigger DOM updates, and inspect console logs side by side.
+          </p>
+        </div>
+        <a class="mentori-cta-dark" href="../learning/javascript/js-tutorial.html">← JS Tutorial</a>
+      </div>
+
+      <div class="mentori-toolbar">
+        <nav class="mentori-tabs" aria-label="Switch playground focus">
+          <a class="mentori-tab-btn" href="html-playground.html">HTML Playground</a>
+          <a class="mentori-tab-btn" href="css-playground.html">CSS Playground</a>
+          <a class="mentori-tab-btn" href="js-playground.html" aria-current="page">JS Playground</a>
+        </nav>
+        <span class="badge badge-component" id="pg-run-count">Runs: 0</span>
+      </div>
+
+      <div class="pg-wrap">
+        <div class="pg-switcher-bar">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.6rem;">
+            <label for="pg-preset-select" style="font-family:var(--font-heading); font-weight:700; font-size:0.9rem;">
+              Tutorial Exercise:
+            </label>
+            <select id="pg-preset-select" class="form-input" style="min-height:40px; padding-block:0.35rem;"></select>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.55rem;">
+            <button type="button" class="btn btn-sm" id="pg-run-btn">▶ Run Code (Ctrl+Enter)</button>
+            <button type="button" class="btn btn-sm btn-white" id="pg-reset-btn">↺ Reset</button>
+            <button type="button" class="btn btn-sm btn-white" id="pg-download-btn">⬇ Export .html</button>
+          </div>
+        </div>
+
+        <div class="pg-workspace">
+          <section class="editor-shell" aria-label="Multi-file code editor">
+            <div class="editor-topbar">
+              <div class="editor-file-tabs" role="tablist" aria-label="Code files">
+                <button type="button" role="tab" class="file-tab-btn" data-file-tab="html" aria-selected="false">index.html</button>
+                <button type="button" role="tab" class="file-tab-btn" data-file-tab="css" aria-selected="false">style.css</button>
+                <button type="button" role="tab" class="file-tab-btn" data-file-tab="js" aria-selected="true">script.js</button>
+              </div>
+              <span style="font-family:var(--font-mono); font-size:0.74rem; color:#9CA3AF;">Tab = 2 spaces</span>
+            </div>
+
+            <label for="pg-code-textarea" class="visually-hidden">Source code editor</label>
+            <textarea id="pg-code-textarea" class="code-textarea" spellcheck="false"></textarea>
+
+            <div class="editor-bottombar">
+              <span>Sandboxed Preview · Safe Client Execution</span>
+              <a href="../learning/javascript/js-tutorial.html" style="color:var(--color-btn);">← Back to JS Tutorial</a>
+            </div>
+          </section>
+
+          <section class="preview-shell" aria-label="Live rendered webpage output">
+            <div class="preview-topbar">
+              <span>LIVE BROWSER PREVIEW</span>
+              <span style="color:var(--color-success-ink);">● Sandboxed iframe</span>
+            </div>
+            <iframe
+              id="pg-preview-iframe"
+              class="preview-iframe"
+              title="Sandboxed live code preview"
+              sandbox="allow-scripts"
+            ></iframe>
+            <div class="console-drawer">
+              <div class="console-header">
+                <span>Console Output (console.log / errors)</span>
+                <button type="button" id="pg-clear-console" style="background:none; border:0; color:#FFF1C2; font-family:var(--font-mono); font-size:0.72rem; cursor:pointer;">Clear</button>
+              </div>
+              <pre id="pg-console-output" class="console-output-pre"></pre>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <footer id="mentori-footer"></footer>
+    </main>
+  </div>
+
+  <script src="../../js/main.js"></script>
+  <script src="../../js/playground.js"></script>
+</body>
+</html>
+

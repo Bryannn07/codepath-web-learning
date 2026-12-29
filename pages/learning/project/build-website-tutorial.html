@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 04: Build a Simple Website | CODEPATH</title>
+  <link rel="stylesheet" href="../../../css/style.css" />
+  <link rel="stylesheet" href="../../../css/tutorial.css" />
+</head>
+<body data-root="../../.." data-page="modules" data-tutorial-module="project">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to capstone project chapters</a>
+
+  <header id="site-header"></header>
+
+  <section class="tutorial-hero">
+    <div class="container tutorial-hero-grid">
+      <div>
+        <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.55rem;">
+          <img src="../../../assets/images/logos/netlify-deploy-logo.svg" alt="Deploy Website Logo" width="38" height="38" />
+          <span class="badge badge-success">Module 04 · Guided Capstone Project</span>
+        </div>
+        <h1 style="font-size:clamp(1.9rem, 3.5vw, 2.65rem); margin-block:0.35rem 0.4rem;" tabindex="-1">
+          Build a Simple Website: From Blank Folder to Live URL
+        </h1>
+        <p style="margin:0 0 1.15rem; color:var(--color-ink-muted); max-width:60ch;">
+          Put HTML, CSS, and JavaScript together step-by-step to craft, audit, zip, and publish your own personal student showcase microsite.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+          <a class="btn btn-component" href="../../playground/html-playground.html?exercise=capstone">&lt;/&gt; Launch Full Starter in Playground</a>
+        </div>
+      </div>
+      <div class="visual-glass-frame">
+        <img src="../../../assets/images/banners/capstone-launch.jpg" alt="3D pastel glass browser cards launching upward with a crystal paper plane" width="640" height="360" />
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="container tutorial-layout">
+    <!-- SIDEBAR KIRI -->
+    <aside class="tutorial-sidebar" aria-label="Capstone project chapters navigation">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.45rem;">
+        <strong style="font-family:var(--font-heading);">Project Progress</strong>
+        <span id="sidebar-progress-label" style="font-family:var(--font-mono); font-size:0.76rem; font-weight:700;">0 / 5</span>
+      </div>
+      <div class="progress-track" aria-label="Capstone project completion">
+        <div class="progress-fill" id="sidebar-progress-fill" style="width:0%;"></div>
+      </div>
+
+      <ol class="sidebar-chapter-list" id="sidebar-chapter-list"></ol>
+
+      <div style="display:flex; flex-direction:column; gap:0.5rem; padding-top:0.75rem; border-top:var(--border-ink);">
+        <a class="btn btn-sm btn-component" href="../../playground/html-playground.html?exercise=capstone">Open Capstone Playground</a>
+        <a class="btn btn-sm" href="../../user/progress.html">Check My Badges →</a>
+      </div>
+    </aside>
+
+    <!-- KANDUNGAN UTAMA -->
+    <div class="tutorial-content-stack">
+
+      <section class="infographic-lab" aria-labelledby="proj-builder-heading">
+        <span class="badge badge-success">Interactive Mini-Site Assembler</span>
+        <h2 id="proj-builder-heading" style="font-size:1.45rem; margin-block:0.5rem 0.45rem;">
+          Toggle Each Build Step &amp; Watch Your Microsite Assemble
+        </h2>
+        <p style="margin:0 0 1rem; color:var(--color-ink-muted); font-size:0.94rem;">
+          Tick or untick the four construction layers below to see how clean folder planning, pastel CSS tokens, Neo-Brutalist borders, and JavaScript events turn raw markup into a polished portfolio card:
+        </p>
+
+        <figure style="margin:0 0 1.15rem;">
+          <img
+            src="../../../assets/images/homepage/web-trio-diagram.svg"
+            alt="Three-pillar web architecture diagram uniting HTML, CSS, and JavaScript"
+            width="720"
+            height="340"
+            style="width:100%; border-radius:12px;"
+          />
+          <figcaption style="font-size:0.82rem; color:var(--color-ink-subtle); margin-top:0.45rem;">
+            Blueprint: Every file in your root folder plays one focused role.
+          </figcaption>
+        </figure>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:1.1rem; align-items:center;">
+          <div style="display:flex; flex-direction:column; gap:0.6rem;">
+            <label style="display:flex; align-items:center; gap:0.55rem; font-weight:700; cursor:pointer;">
+              <input type="checkbox" data-proj-feature="badge" checked style="width:18px; height:18px;" />
+              <span>1. Semantic HTML Status Badge</span>
+            </label>
+            <label style="display:flex; align-items:center; gap:0.55rem; font-weight:700; cursor:pointer;">
+              <input type="checkbox" data-proj-feature="pastel" checked style="width:18px; height:18px;" />
+              <span>2. Apply Pastel Brand Tokens</span>
+            </label>
+            <label style="display:flex; align-items:center; gap:0.55rem; font-weight:700; cursor:pointer;">
+              <input type="checkbox" data-proj-feature="brutal" checked style="width:18px; height:18px;" />
+              <span>3. Add 2px Ink Border &amp; Offset Shadow</span>
+            </label>
+            <label style="display:flex; align-items:center; gap:0.55rem; font-weight:700; cursor:pointer;">
+              <input type="checkbox" data-proj-feature="js" checked style="width:18px; height:18px;" />
+              <span>4. Wire JavaScript Click Event</span>
+            </label>
+          </div>
+
+          <div id="proj-live-card" style="padding:1.35rem; transition:all 200ms ease;">
+            <span id="proj-preview-badge" class="badge badge-white" style="margin-bottom:0.5rem;">Available for Projects</span>
+            <h3 style="margin:0.2rem 0 0.35rem; font-size:1.3rem;">Student Web Creator</h3>
+            <p style="margin:0 0 0.95rem; font-size:0.9rem;">Built with vanilla HTML5, CSS3 Grid, and ES6 JavaScript.</p>
+            <button type="button" id="proj-preview-btn" style="padding:0.55rem 1rem; border:2px solid #111827; border-radius:8px; font-family:var(--font-heading); font-weight:700; cursor:pointer;">
+              Hire Me (Interactive ✓)
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="video-frame-card" aria-labelledby="proj-video-heading">
+        <span class="badge badge-white">Capstone Video Walkthrough</span>
+        <h2 id="proj-video-heading" style="font-size:1.3rem; margin-block:0.65rem 0.2rem;">
+          How HTML, CSS &amp; JavaScript Fit Together in a Real Website Project
+        </h2>
+        <div class="video-aspect">
+          <iframe
+            id="tutorial-video-iframe"
+            src="https://www.youtube-nocookie.com/embed/gQojMIhELvM"
+            title="Building a Complete Beginner Website with HTML, CSS and JavaScript"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <details class="transcript-box">
+          <summary>Read Video Key Summary &amp; Accessible Transcript Notes</summary>
+          <p style="margin:0.65rem 0 0; color:var(--color-ink-muted);">
+            This walkthrough demonstrates organizing a clean project folder (<code>index.html</code>, <code>css/style.css</code>, <code>js/app.js</code>, and <code>assets/</code>), linking external stylesheets and scripts using relative paths, and testing responsiveness across mobile and desktop viewports.
+          </p>
+        </details>
+      </section>
+
+      <!-- BAB 1 -->
+      <article class="chapter-card" id="proj-1">
+        <div class="chapter-header-row">
+          <span class="badge badge-success">Chapter 01 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">Step 1 · Architecture</span>
+        </div>
+        <h2 class="chapter-title">1. Wireframing &amp; Clean Folder Setup</h2>
+        <div class="chapter-prose">
+          <p>
+            Before writing code, sketch your sections (Header, Hero, Project Grid, Contact Footer) and organize a clean root folder using lowercase, hyphenated filenames and relative paths—so your project works anywhere even when zipped and shared!
+          </p>
+        </div>
+        <div class="code-window">
+          <div class="code-window-bar"><span>folder-structure.txt</span></div>
+          <pre><code>my-portfolio/
+├── index.html        # Entry HTML document
+├── css/
+│   └── style.css     # Tokens, layout &amp; responsive rules
+├── js/
+│   └── app.js        # Interactive filter &amp; theme toggle
+└── assets/
+    └── avatar.svg    # Vector graphics with alt text</code></pre>
+        </div>
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/html-playground.html?exercise=capstone">Open Capstone Starter →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="proj-1">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 2 -->
+      <article class="chapter-card" id="proj-2">
+        <div class="chapter-header-row">
+          <span class="badge badge-success">Chapter 02 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">Step 2 · Markup</span>
+        </div>
+        <h2 class="chapter-title">2. Crafting Semantic HTML Sections</h2>
+        <div class="chapter-prose">
+          <p>
+            Build the complete page skeleton first—and verify that every heading, list, button, and link makes sense even before CSS is attached. Add a <em>Skip to content</em> link at the very top of <code>&lt;body&gt;</code> for keyboard accessibility.
+          </p>
+        </div>
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>index.html</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-proj-2">Copy Code</button>
+          </div>
+          <pre><code id="code-proj-2">&lt;header class="site-nav"&gt;
+  &lt;strong&gt;Bryan.dev&lt;/strong&gt;
+  &lt;nav aria-label="Primary"&gt;
+    &lt;a href="#work"&gt;Projects&lt;/a&gt;
+    &lt;a href="#contact"&gt;Contact&lt;/a&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main id="work"&gt;
+  &lt;h1&gt;Hi, I design interactive websites.&lt;/h1&gt;
+  &lt;div class="filter-row"&gt;
+    &lt;button type="button" data-filter="all"&gt;All&lt;/button&gt;
+    &lt;button type="button" data-filter="web"&gt;Web Apps&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/main&gt;</code></pre>
+        </div>
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/html-playground.html?exercise=capstone">Test in Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="proj-2">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 3 -->
+      <article class="chapter-card" id="proj-3">
+        <div class="chapter-header-row">
+          <span class="badge badge-success">Chapter 03 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">Step 3 · Visual Design</span>
+        </div>
+        <h2 class="chapter-title">3. Styling Cards, Buttons &amp; Responsive Grid</h2>
+        <div class="chapter-prose">
+          <p>
+            Link <code>css/style.css</code> inside <code>&lt;head&gt;</code>, define your color tokens on <code>:root</code>, and lay out your project showcase using an auto-fitting CSS Grid with tactile hover feedback.
+          </p>
+        </div>
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>css/style.css</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-proj-3">Copy Code</button>
+          </div>
+          <pre><code id="code-proj-3">.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.project-card {
+  background: #FFFFFF;
+  border: 2px solid #111827;
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 #111827;
+  padding: 1.25rem;
+}</code></pre>
+        </div>
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/html-playground.html?exercise=capstone">Test in Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="proj-3">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 4 -->
+      <article class="chapter-card" id="proj-4">
+        <div class="chapter-header-row">
+          <span class="badge badge-success">Chapter 04 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">Step 4 · Interactivity</span>
+        </div>
+        <h2 class="chapter-title">4. Wiring Interactive Category Filtering in JS</h2>
+        <div class="chapter-prose">
+          <p>
+            Place <code>&lt;script src="js/app.js"&gt;&lt;/script&gt;</code> right before <code>&lt;/body&gt;</code> and connect your filter buttons so visitors can filter project cards instantaneously without reloading the page.
+          </p>
+        </div>
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>js/app.js</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-proj-4">Copy Code</button>
+          </div>
+          <pre><code id="code-proj-4">document.querySelectorAll('[data-filter]').forEach((btn) =&gt; {
+  btn.addEventListener('click', () =&gt; {
+    const category = btn.dataset.filter;
+    document.querySelectorAll('.project-card').forEach((card) =&gt; {
+      card.hidden = category !== 'all' &amp;&amp; card.dataset.cat !== category;
+    });
+  });
+});</code></pre>
+        </div>
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/html-playground.html?exercise=capstone">Run Live Filter in Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="proj-4">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 5 -->
+      <article class="chapter-card" id="proj-5">
+        <div class="chapter-header-row">
+          <span class="badge badge-success">Chapter 05 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">Step 5 · Launch</span>
+        </div>
+        <h2 class="chapter-title">5. Accessibility Audit &amp; Publishing Online</h2>
+        <div class="chapter-prose">
+          <p>
+            Before zipping or deploying to GitHub Pages / Netlify, run this 4-point launch checklist:
+          </p>
+          <ul>
+            <li><strong>Keyboard Only Test:</strong> Press <kbd>Tab</kbd> across the entire page and confirm every interactive button and link shows a clear <code>:focus-visible</code> ring.</li>
+            <li><strong>Viewport Resize:</strong> Test at <code>375px</code> (mobile), <code>768px</code> (tablet), and <code>1280px</code> (desktop) with zero horizontal overflow.</li>
+            <li><strong>Relative Paths Only:</strong> Use relative paths (<code>css/style.css</code>, not <code>C:\Users\...</code>) so your zipped folder works on any machine!</li>
+            <li><strong>Alt Text &amp; Labels:</strong> Verify every <code>&lt;img&gt;</code> has <code>alt</code> and every form input has a matching <code>&lt;label&gt;</code>.</li>
+          </ul>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+            <a class="btn btn-sm btn-component" href="../../playground/html-playground.html?exercise=capstone">Build Yours in Playground →</a>
+            <a class="btn btn-sm btn-brand" href="../../user/progress.html">View Unlocked Badges 🏆</a>
+          </div>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="proj-5">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="../../../js/main.js"></script>
+  <script src="../../../js/tutorial.js"></script>
+</body>
+</html>
+

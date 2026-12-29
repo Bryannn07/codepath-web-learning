@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!-- Code Blocks & Progress Bars -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Progress &amp; Badges | CODEPATH</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/progress.css" />
+  <link rel="stylesheet" href="../../css/workspace-shell.css" />
+</head>
+<body class="glass-page" data-shell="mentori" data-root="../.." data-page="progress">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to learning progress</a>
+
+  <div class="mentori-shell">
+    <header id="mentori-mobile-bar"></header>
+    <aside id="mentori-sidebar"></aside>
+
+    <main id="main-content" class="mentori-workspace">
+      <div class="mentori-banner" role="status">
+        <div class="mentori-banner-text">
+          <strong>Live Progress Tracker</strong>
+          <span>Every completed tutorial chapter, playground run, and quiz attempt syncs automatically to your account.</span>
+        </div>
+        <button type="button" class="mentori-banner-close" data-dismiss-banner="progress_tip" aria-label="Dismiss tip banner">✕</button>
+      </div>
+
+      <div class="mentori-page-header">
+        <div>
+          <span class="badge badge-component">Learning Analytics &amp; Achievements</span>
+          <h1 class="mentori-page-title" tabindex="-1">My Learning Progress</h1>
+          <p class="mentori-page-sub">
+            Track your module completion, unlock all 8 developer badges, and review your quiz history.
+          </p>
+        </div>
+        <a class="mentori-cta-dark" href="../learning/modules.html">Continue Modules →</a>
+      </div>
+
+      <div class="progress-wrap">
+
+        <section class="progress-overview-grid" aria-label="Course completion breakdown">
+          <div class="glass-card glass-card-component radial-ring-box">
+            <svg class="radial-svg" viewBox="0 0 160 160" role="img" aria-label="Overall course progress ring">
+              <circle cx="80" cy="80" r="66" fill="none" stroke="#FFFFFF" stroke-width="14" />
+              <circle
+                id="radial-progress-circle"
+                cx="80"
+                cy="80"
+                r="66"
+                fill="none"
+                stroke="#111827"
+                stroke-width="14"
+                stroke-linecap="round"
+                transform="rotate(-90 80 80)"
+                style="transition: stroke-dashoffset 600ms ease;"
+              />
+              <text
+                id="radial-progress-text"
+                x="80"
+                y="88"
+                text-anchor="middle"
+                font-family="'Space Grotesk', sans-serif"
+                font-size="28"
+                font-weight="800"
+                fill="#111827"
+              >
+                0%
+              </text>
+            </svg>
+            <p id="radial-progress-sub" style="margin:0; font-weight:700; font-size:0.92rem;"></p>
+            <a class="btn btn-sm btn-white" href="../learning/modules.html">Open Modules →</a>
+          </div>
+
+          <div class="glass-card">
+            <h2 style="font-size:1.25rem; margin-bottom:1rem;">Completion by Module</h2>
+            <div class="module-progress-list" id="module-breakdown-list"></div>
+          </div>
+        </section>
+
+        <!-- Badges -->
+        <section style="margin-bottom:2rem;" aria-labelledby="badges-heading">
+          <div class="mentori-toolbar" style="margin-bottom:1rem;">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.65rem;">
+              <h2 id="badges-heading" style="margin:0; font-size:1.35rem;">Developer Achievement Badges</h2>
+              <span class="badge badge-brand" id="unlocked-badge-count">0 / 8 Unlocked</span>
+            </div>
+            <div class="mentori-tabs" role="toolbar" aria-label="Filter achievement badges">
+              <button type="button" class="mentori-tab-btn" data-badge-filter="all" aria-pressed="true">All (8)</button>
+              <button type="button" class="mentori-tab-btn" data-badge-filter="unlocked" aria-pressed="false">Unlocked</button>
+              <button type="button" class="mentori-tab-btn" data-badge-filter="locked" aria-pressed="false">Locked</button>
+            </div>
+          </div>
+          <div class="badges-grid" id="achievements-grid"></div>
+        </section>
+
+        <!-- Quiz Engine -->
+        <section class="glass-card" aria-labelledby="quiz-log-heading">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem; margin-bottom:0.75rem;">
+            <h2 id="quiz-log-heading" style="margin:0; font-size:1.3rem;">Quiz Attempt History</h2>
+            <a class="btn btn-sm btn-component" href="../quiz/html-quiz.html">Take a Quiz →</a>
+          </div>
+          <div class="quiz-table-wrap">
+            <table class="quiz-table">
+              <caption>Recorded quiz submissions linked to your student account</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Attempt</th>
+                  <th scope="col">Module</th>
+                  <th scope="col">Correct</th>
+                  <th scope="col">Score</th>
+                  <th scope="col">Date</th>
+                </tr>
+              </thead>
+              <tbody id="quiz-history-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <footer id="mentori-footer"></footer>
+    </main>
+  </div>
+
+  <script src="../../js/main.js"></script>
+  <script src="../../js/progress.js"></script>
+</body>
+</html>
+

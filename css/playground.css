@@ -1,0 +1,193 @@
+/* Dashboard */
+
+.pg-header-band {
+  background: linear-gradient(135deg, rgba(255, 214, 165, 0.56) 0%, rgba(254, 216, 236, 0.42) 100%);
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.85);
+  padding-block: 1.8rem;
+}
+
+.pg-wrap {
+  padding-block: 1.75rem 3.5rem;
+}
+
+.pg-switcher-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+  padding: 0.95rem 1.15rem;
+  background: rgba(255, 255, 255, 0.78);
+  border: var(--border-glass);
+  outline: 1px solid rgba(17, 24, 39, 0.08);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.pg-module-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pg-workspace {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.pg-workspace > * {
+  min-width: 0;
+}
+
+@media (min-width: 960px) {
+  .pg-workspace {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}
+
+.editor-shell {
+  background: var(--color-code-bg);
+  border: 1.5px solid rgba(255, 255, 255, 0.24);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 22px 48px -12px rgba(17, 24, 39, 0.28);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.editor-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.72rem 1rem;
+  background: #10121E;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.editor-file-tabs {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.file-tab-btn {
+  padding: 0.38rem 0.85rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: #E5E7EB;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.file-tab-btn[aria-selected="true"] {
+  background: var(--color-brand);
+  color: var(--color-ink);
+  border-color: var(--color-brand);
+}
+
+.file-tab-btn:focus-visible {
+  outline: 2px solid var(--color-btn);
+  outline-offset: 2px;
+}
+
+.code-textarea {
+  width: 100%;
+  min-height: 350px;
+  flex: 1;
+  padding: 1.05rem 1.2rem;
+  background: #161826;
+  color: #F8FAFC;
+  border: 0;
+  resize: vertical;
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.code-textarea:focus {
+  outline: none;
+  background: #1B1E2E;
+}
+
+.editor-bottombar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.72rem 1rem;
+  background: #10121E;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #CBD5E1;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+}
+
+.preview-shell {
+  background: rgba(255, 255, 255, 0.88);
+  border: var(--border-glass);
+  outline: 1px solid rgba(17, 24, 39, 0.10);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.preview-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.72rem 1.05rem;
+  background: linear-gradient(135deg, rgba(255, 214, 165, 0.75), rgba(254, 216, 236, 0.62));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.85);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.preview-iframe {
+  width: 100%;
+  min-height: 275px;
+  flex: 1;
+  border: 0;
+  background: #FFFFFF;
+}
+
+.console-drawer {
+  background: #10121E;
+  color: #E5E7EB;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 0.72rem 1.05rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.console-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.35rem;
+  color: var(--color-brand);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.console-output-pre {
+  margin: 0;
+  min-height: 58px;
+  max-height: 115px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  color: #CAFFBF;
+}
+

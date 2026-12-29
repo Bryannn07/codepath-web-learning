@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Developer Avatar 4 - Robot Coder">
+  <circle cx="60" cy="60" r="56" fill="#FFD6A5" stroke="#111827" stroke-width="4"/>
+  <line x1="60" y1="20" x2="60" y2="32" stroke="#111827" stroke-width="3"/>
+  <circle cx="60" cy="18" r="5" fill="#FFF1C2" stroke="#111827" stroke-width="2.5"/>
+  <rect x="34" y="32" width="52" height="42" rx="12" fill="#FFFFFF" stroke="#111827" stroke-width="3"/>
+  <circle cx="49" cy="50" r="5" fill="#B7EDF7" stroke="#111827" stroke-width="2.5"/>
+  <circle cx="71" cy="50" r="5" fill="#B7EDF7" stroke="#111827" stroke-width="2.5"/>
+  <rect x="48" y="61" width="24" height="5" rx="2.5" fill="#CAFFBF" stroke="#111827" stroke-width="2"/>
+  <path d="M28 104C34 84 86 84 92 104" fill="#FED8EC" stroke="#111827" stroke-width="3"/>
+</svg>

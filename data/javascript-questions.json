@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "question": "Which keyword declares a block-scoped variable whose reference cannot be reassigned?",
+    "options": ["var", "const", "let", "static"],
+    "answer": 1,
+    "explanation": "const creates a block-scoped binding that cannot be reassigned, making it the safest default in modern ES6+ code."
+  },
+  {
+    "id": 2,
+    "question": "Which DOM method returns the first element matching a CSS selector such as '#submit-btn' or '.card'?",
+    "options": [
+      "document.getElement('#submit-btn')",
+      "document.querySelector('#submit-btn')",
+      "window.findCss('#submit-btn')",
+      "document.selectNode('#submit-btn')"
+    ],
+    "answer": 1,
+    "explanation": "document.querySelector() accepts any valid CSS selector and returns the first matching Element (or null)."
+  },
+  {
+    "id": 3,
+    "question": "Why is element.textContent safer than element.innerHTML when displaying user-typed text?",
+    "options": [
+      "textContent automatically translates text into Bahasa Melayu",
+      "textContent inserts plain text without parsing HTML tags, preventing XSS script injection",
+      "innerHTML only works inside tables",
+      "textContent changes the CSS font-family"
+    ],
+    "answer": 1,
+    "explanation": "textContent escapes characters like <script> safely as literal text rather than executing injected HTML."
+  },
+  {
+    "id": 4,
+    "question": "What is the recommended modern way to run a function when a user clicks a button?",
+    "options": [
+      "btn.addEventListener('click', handleClick);",
+      "<div hover=\"handleClick()\">",
+      "document.listenAll('mouse', handleClick);",
+      "btn.clickNow = true;"
+    ],
+    "answer": 0,
+    "explanation": "addEventListener('click', fn) cleanly separates JavaScript logic from HTML and allows multiple listeners on one element."
+  },
+  {
+    "id": 5,
+    "question": "Because localStorage stores strings only, how should you save a JavaScript object like { score: 90 }?",
+    "options": [
+      "localStorage.setItem('quiz', { score: 90 });",
+      "localStorage.setItem('quiz', JSON.stringify({ score: 90 }));",
+      "localStorage.saveObject('quiz', 90);",
+      "JSON.parse(localStorage.put('quiz'));"
+    ],
+    "answer": 1,
+    "explanation": "JSON.stringify() serializes objects or arrays into a JSON string for storage, and JSON.parse() restores them when read back."
+  },
+  {
+    "id": 6,
+    "question": "Inside a form's 'submit' event listener, what does event.preventDefault() do?",
+    "options": [
+      "Clears every input field immediately",
+      "Stops the browser's default page reload so JavaScript can validate and handle submission smoothly",
+      "Disables the keyboard",
+      "Deletes localStorage"
+    ],
+    "answer": 1,
+    "explanation": "event.preventDefault() cancels the browser's full-page form POST/GET navigation so client-side JS can process the data."
+  },
+  {
+    "id": 7,
+    "question": "Which Array method transforms every item in an array and returns a brand-new array of the same length?",
+    "options": ["array.forEach()", "array.map()", "array.pop()", "array.includes()"],
+    "answer": 1,
+    "explanation": "Array.prototype.map() applies a callback to each element and returns a new array of transformed values."
+  },
+  {
+    "id": 8,
+    "question": "When using fetch() inside an async function, how do you parse a JSON response body?",
+    "options": [
+      "const data = await response.json();",
+      "const data = response.toTextObject();",
+      "const data = JSON.fetch(response);",
+      "const data = response.body.parseXML();"
+    ],
+    "answer": 0,
+    "explanation": "response.json() returns a Promise that resolves to the parsed JavaScript object or array."
+  },
+  {
+    "id": 9,
+    "question": "How do you toggle a CSS class named 'is-open' on an element every time a button is pressed?",
+    "options": [
+      "element.className.switch('is-open');",
+      "element.classList.toggle('is-open');",
+      "element.style.class = 'is-open';",
+      "element.toggleAttribute('css-open');"
+    ],
+    "answer": 1,
+    "explanation": "classList.toggle('is-open') adds the class if missing, removes it if present, and returns the resulting boolean state."
+  },
+  {
+    "id": 10,
+    "question": "What does `${userName} scored ${points}%` represent in modern JavaScript?",
+    "options": [
+      "A regular expression",
+      "A template literal using backticks (`) for clean string interpolation",
+      "A CSS variable",
+      "An HTML comment"
+    ],
+    "answer": 1,
+    "explanation": "Template literals enclosed in backticks (`...`) embed expressions cleanly with ${expression} without messy + concatenation."
+  }
+]

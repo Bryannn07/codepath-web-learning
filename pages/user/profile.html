@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!-- Base Reset & Accessibility -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile | CODEPATH</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/profile.css" />
+  <link rel="stylesheet" href="../../css/workspace-shell.css" />
+</head>
+<body class="glass-page" data-shell="mentori" data-root="../.." data-page="profile">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to profile settings</a>
+
+  <div class="mentori-shell">
+    <header id="mentori-mobile-bar"></header>
+    <aside id="mentori-sidebar"></aside>
+
+    <main id="main-content" class="mentori-workspace">
+      <div class="mentori-banner" role="status">
+        <div class="mentori-banner-text">
+          <strong>Account &amp; Personalization</strong>
+          <span>Your profile avatar, learner bio, and progress stats are saved locally in this browser.</span>
+        </div>
+        <button type="button" class="mentori-banner-close" data-dismiss-banner="profile_tip" aria-label="Dismiss tip banner">✕</button>
+      </div>
+
+      <div class="mentori-page-header">
+        <div>
+          <span class="badge badge-brand">Student Account Settings</span>
+          <h1 class="mentori-page-title" tabindex="-1">My Developer Profile</h1>
+          <p class="mentori-page-sub">
+            Customize your studio avatar and update your personal details or account password.
+          </p>
+        </div>
+        <a class="mentori-cta-dark" href="../dashboard/dashboard.html">Back to Dashboard</a>
+      </div>
+
+      <div class="profile-wrap">
+        <div class="profile-grid">
+
+          <section class="glass-card glass-card-brand profile-identity-card" aria-label="Profile overview">
+            <img
+              id="profile-avatar-img"
+              class="profile-avatar-large"
+              src="../../assets/images/profile/avatar-1.svg"
+              alt="Selected student profile avatar"
+              width="112"
+              height="112"
+            />
+            <div>
+              <h2 id="profile-display-name" style="margin:0; font-size:1.45rem;">Student</h2>
+              <p id="profile-display-username" style="margin:0.15rem 0; font-family:var(--font-mono); font-size:0.88rem; font-weight:700;"></p>
+              <p id="profile-display-email" style="margin:0; font-size:0.88rem; color:var(--color-ink-muted);"></p>
+            </div>
+
+            <p id="profile-display-bio" style="margin:0.25rem 0; font-size:0.92rem; max-width:34ch;"></p>
+            <span class="badge badge-white" id="profile-joined">Member since 2026</span>
+
+            <div style="width:100%; padding-top:0.65rem; border-top:1px solid rgba(17,24,39,0.16);">
+              <p style="margin:0 0 0.45rem; font-family:var(--font-mono); font-size:0.75rem; font-weight:700; text-transform:uppercase;">
+                Choose Avatar Style:
+              </p>
+              <div class="avatar-picker-row">
+                <button type="button" class="avatar-choice-btn" data-avatar-file="avatar-1.svg" aria-label="Choose Cyan Glasses avatar" aria-pressed="true">
+                  <img src="../../assets/images/profile/avatar-1.svg" alt="" width="44" height="44" />
+                </button>
+                <button type="button" class="avatar-choice-btn" data-avatar-file="avatar-2.svg" aria-label="Choose Blush Headphones avatar" aria-pressed="false">
+                  <img src="../../assets/images/profile/avatar-2.svg" alt="" width="44" height="44" />
+                </button>
+                <button type="button" class="avatar-choice-btn" data-avatar-file="avatar-3.svg" aria-label="Choose Mint Cap avatar" aria-pressed="false">
+                  <img src="../../assets/images/profile/avatar-3.svg" alt="" width="44" height="44" />
+                </button>
+                <button type="button" class="avatar-choice-btn" data-avatar-file="avatar-4.svg" aria-label="Choose Robot Coder avatar" aria-pressed="false">
+                  <img src="../../assets/images/profile/avatar-4.svg" alt="" width="44" height="44" />
+                </button>
+              </div>
+            </div>
+
+            <div class="profile-mini-stats">
+              <div class="profile-mini-tile">
+                <strong id="prof-stat-pct" style="display:block; font-family:var(--font-heading); font-size:1.15rem;">0%</strong>
+                <span style="font-size:0.75rem;">Progress</span>
+              </div>
+              <div class="profile-mini-tile">
+                <strong id="prof-stat-chap" style="display:block; font-family:var(--font-heading); font-size:1.15rem;">0/20</strong>
+                <span style="font-size:0.75rem;">Chapters</span>
+              </div>
+              <div class="profile-mini-tile">
+                <strong id="prof-stat-quiz" style="display:block; font-family:var(--font-heading); font-size:1.15rem;">0</strong>
+                <span style="font-size:0.75rem;">Quizzes</span>
+              </div>
+            </div>
+          </section>
+
+          <div class="forms-stack">
+            <section class="glass-card" aria-labelledby="edit-prof-heading">
+              <h2 id="edit-prof-heading" style="font-size:1.3rem; margin-bottom:1rem;">Edit Profile Information</h2>
+              <form id="profile-edit-form" style="display:flex; flex-direction:column; gap:0.95rem;">
+                <div class="form-group">
+                  <label class="form-label" for="edit-fullname">Full Name</label>
+                  <input class="form-input" type="text" id="edit-fullname" autocomplete="name" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="edit-username">Username</label>
+                  <input class="form-input" type="text" id="edit-username" autocomplete="username" spellcheck="false" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="edit-email">Email Address</label>
+                  <input class="form-input" type="email" id="edit-email" autocomplete="email" spellcheck="false" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="edit-bio">Short Learner Bio</label>
+                  <input class="form-input" type="text" id="edit-bio" maxlength="120" placeholder="Tell us what you want to build!" />
+                </div>
+                <div>
+                  <button type="submit" class="btn">Save Profile Changes</button>
+                </div>
+              </form>
+            </section>
+
+            <section class="glass-card" aria-labelledby="pw-heading">
+              <h2 id="pw-heading" style="font-size:1.25rem; margin-bottom:0.85rem;">Update Password</h2>
+              <form id="password-change-form" style="display:flex; flex-direction:column; gap:0.9rem;">
+                <div class="form-group">
+                  <label class="form-label" for="pw-current">Current Password</label>
+                  <input class="form-input" type="password" id="pw-current" autocomplete="current-password" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="pw-new">New Password (min 6 chars)</label>
+                  <input class="form-input" type="password" id="pw-new" autocomplete="new-password" minlength="6" required />
+                </div>
+                <div>
+                  <button type="submit" class="btn btn-white">Update Password</button>
+                </div>
+              </form>
+            </section>
+
+            <section class="glass-card" aria-labelledby="danger-heading">
+              <h2 id="danger-heading" style="font-size:1.15rem; margin-bottom:0.4rem;">Demo &amp; Reset Controls</h2>
+              <p style="margin:0 0 0.85rem; font-size:0.88rem; color:var(--color-ink-muted);">
+                Want to test unlocking chapters and badges from zero during a presentation rehearsal? Reset your progress below:
+              </p>
+              <button type="button" class="btn btn-sm btn-danger" id="reset-progress-btn">Reset Learning Progress</button>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <footer id="mentori-footer"></footer>
+    </main>
+  </div>
+
+  <script src="../../js/main.js"></script>
+  <script src="../../js/profile.js"></script>
+</body>
+</html>
+

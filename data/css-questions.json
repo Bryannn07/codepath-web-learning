@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "question": "What does setting box-sizing: border-box; do to an element?",
+    "options": [
+      "Adds an automatic 2px black border around every element",
+      "Includes padding and border inside the element's declared width and height",
+      "Converts inline elements into Flexbox containers",
+      "Removes all outer margins"
+    ],
+    "answer": 1,
+    "explanation": "With border-box, adding padding or borders never inflates an element beyond its specified width, keeping grids predictable."
+  },
+  {
+    "id": 2,
+    "question": "How do you declare and read a CSS Custom Property (design token) for a brand color?",
+    "options": [
+      "$brand: #B7EDF7; and color: $brand;",
+      "@brand: #B7EDF7; and color: use(@brand);",
+      "--color-brand: #B7EDF7; on :root and background: var(--color-brand);",
+      "token(brand, #B7EDF7); and background: token(brand);"
+    ],
+    "answer": 2,
+    "explanation": "Native CSS variables begin with two dashes (--color-brand) and are referenced anywhere via var(--color-brand)."
+  },
+  {
+    "id": 3,
+    "question": "In the CSS Box Model, ordered from the innermost content outward, what is the correct sequence of layers?",
+    "options": [
+      "Content -> Padding -> Border -> Margin",
+      "Content -> Margin -> Border -> Padding",
+      "Padding -> Content -> Margin -> Border",
+      "Border -> Padding -> Content -> Margin"
+    ],
+    "answer": 0,
+    "explanation": "Padding cushions the Content inside the Border, while Margin pushes neighboring elements away outside the Border."
+  },
+  {
+    "id": 4,
+    "question": "According to WCAG AA accessibility standards, what is the minimum contrast ratio for normal body text against its background?",
+    "options": ["1.5 : 1", "2.0 : 1", "4.5 : 1", "21 : 1"],
+    "answer": 2,
+    "explanation": "Normal body text needs at least a 4.5:1 contrast ratio (3:1 for large text and UI boundaries) so users can read comfortably."
+  },
+  {
+    "id": 5,
+    "question": "Which CSS Grid rule creates responsive columns that wrap automatically without media queries?",
+    "options": [
+      "grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));",
+      "display: block; columns: auto;",
+      "flex-direction: grid-wrap;",
+      "grid-auto-flow: fixed-3;"
+    ],
+    "answer": 0,
+    "explanation": "repeat(auto-fit, minmax(250px, 1fr)) packs as many >=250px columns as fit and stretches them evenly to fill remaining space."
+  },
+  {
+    "id": 6,
+    "question": "Which pseudo-class styles a clear focus ring for keyboard Tab navigation without showing outlines on mouse clicks?",
+    "options": [":hover-only", ":focus-visible", ":active-key", ":checked"],
+    "answer": 1,
+    "explanation": ":focus-visible displays focus indicators specifically when keyboard or assistive navigation is active."
+  },
+  {
+    "id": 7,
+    "question": "Which CSS properties are animated directly on the GPU compositor thread for smooth 60fps micro-interactions?",
+    "options": [
+      "width, height, and top",
+      "margin-left and padding-top",
+      "transform and opacity",
+      "border-width and font-size"
+    ],
+    "answer": 2,
+    "explanation": "Animating transform and opacity avoids expensive layout recalculations and keeps transitions silky smooth."
+  },
+  {
+    "id": 8,
+    "question": "How do you create a frosted Glassmorphism card effect over pastel background shapes?",
+    "options": [
+      "Semi-transparent rgba() background paired with backdrop-filter: blur(18px);",
+      "opacity: 0.1; on the entire card including text",
+      "filter: grayscale(100%);",
+      "background: solid #000000;"
+    ],
+    "answer": 0,
+    "explanation": "backdrop-filter: blur() blurs whatever sits behind a translucent rgba() surface while keeping the foreground text sharp."
+  },
+  {
+    "id": 9,
+    "question": "Which media query respects users who prefer minimal spatial motion or animations?",
+    "options": [
+      "@media (animation: off)",
+      "@media (prefers-reduced-motion: reduce)",
+      "@media (screen-speed: slow)",
+      "@media (no-transform)"
+    ],
+    "answer": 1,
+    "explanation": "prefers-reduced-motion lets stylesheets disable or soften spatial movement for users sensitive to motion."
+  },
+  {
+    "id": 10,
+    "question": "In a horizontal Flexbox bar (flex-direction: row), which property spreads the logo to the left and action buttons to the right?",
+    "options": [
+      "align-content: stretch;",
+      "justify-content: space-between;",
+      "float: both;",
+      "vertical-align: middle;"
+    ],
+    "answer": 1,
+    "explanation": "justify-content controls distribution along the main axis; space-between places the first and last flex items at opposite ends."
+  }
+]

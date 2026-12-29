@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="HTML DOM Tree Infographic showing document, html, head, body, header, main, and button nodes">
+  <rect width="760" height="320" rx="16" fill="#FFF9FC" stroke="#111827" stroke-width="2.5"/>
+  <text x="24" y="34" font-family="sans-serif" font-weight="700" font-size="15" fill="#111827">HTML Document Object Model (DOM) Hierarchy</text>
+  <!-- Connector lines -->
+  <g stroke="#111827" stroke-width="2.5" fill="none">
+    <path d="M380 78 V110 M210 110 H550 M210 110 V135 M550 110 V135"/>
+    <path d="M210 175 V205 M120 205 H300 M120 205 V232 M300 205 V232"/>
+    <path d="M550 175 V205 M430 205 H670 M430 205 V232 M550 205 V232 M670 205 V232"/>
+  </g>
+  <!-- Root -->
+  <g transform="translate(310 42)">
+    <rect x="3" y="3" width="140" height="36" rx="8" fill="#111827"/>
+    <rect width="140" height="36" rx="8" fill="#B7EDF7" stroke="#111827" stroke-width="2"/>
+    <text x="70" y="23" text-anchor="middle" font-family="monospace" font-weight="700" font-size="14" fill="#111827">&lt;html lang="en"&gt;</text>
+  </g>
+  <!-- Head & Body -->
+  <g transform="translate(145 135)">
+    <rect x="3" y="3" width="130" height="38" rx="8" fill="#111827"/>
+    <rect width="130" height="38" rx="8" fill="#FED8EC" stroke="#111827" stroke-width="2"/>
+    <text x="65" y="24" text-anchor="middle" font-family="monospace" font-weight="700" font-size="14" fill="#111827">&lt;head&gt;</text>
+  </g>
+  <g transform="translate(485 135)">
+    <rect x="3" y="3" width="130" height="38" rx="8" fill="#111827"/>
+    <rect width="130" height="38" rx="8" fill="#FFD6A5" stroke="#111827" stroke-width="2"/>
+    <text x="65" y="24" text-anchor="middle" font-family="monospace" font-weight="700" font-size="14" fill="#111827">&lt;body&gt;</text>
+  </g>
+  <!-- Children of Head -->
+  <g transform="translate(65 232)">
+    <rect width="110" height="44" rx="8" fill="#FFFFFF" stroke="#111827" stroke-width="2"/>
+    <text x="55" y="21" text-anchor="middle" font-family="monospace" font-weight="700" font-size="13" fill="#111827">&lt;title&gt;</text>
+    <text x="55" y="36" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#374151">Tab Title</text>
+  </g>
+  <g transform="translate(245 232)">
+    <rect width="110" height="44" rx="8" fill="#FFFFFF" stroke="#111827" stroke-width="2"/>
+    <text x="55" y="21" text-anchor="middle" font-family="monospace" font-weight="700" font-size="13" fill="#111827">&lt;meta&gt;</text>
+    <text x="55" y="36" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#374151">UTF-8 / Viewport</text>
+  </g>
+  <!-- Children of Body -->
+  <g transform="translate(378 232)">
+    <rect width="104" height="44" rx="8" fill="#FFF1C2" stroke="#111827" stroke-width="2"/>
+    <text x="52" y="21" text-anchor="middle" font-family="monospace" font-weight="700" font-size="13" fill="#111827">&lt;header&gt;</text>
+    <text x="52" y="36" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#374151">Logo &amp; Nav</text>
+  </g>
+  <g transform="translate(498 232)">
+    <rect width="104" height="44" rx="8" fill="#CAFFBF" stroke="#111827" stroke-width="2"/>
+    <text x="52" y="21" text-anchor="middle" font-family="monospace" font-weight="700" font-size="13" fill="#111827">&lt;main&gt;</text>
+    <text x="52" y="36" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#14532D">Core Content</text>
+  </g>
+  <g transform="translate(618 232)">
+    <rect width="104" height="44" rx="8" fill="#FFF1C2" stroke="#111827" stroke-width="2"/>
+    <text x="52" y="21" text-anchor="middle" font-family="monospace" font-weight="700" font-size="13" fill="#111827">&lt;footer&gt;</text>
+    <text x="52" y="36" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#374151">Credits &amp; Links</text>
+  </g>
+</svg>

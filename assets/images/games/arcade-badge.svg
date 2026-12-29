@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" role="img" aria-label="Game Zone Arcade Controller Sticker">
+  <rect x="12" y="14" width="196" height="114" rx="16" fill="#111827"/>
+  <rect x="6" y="8" width="196" height="114" rx="16" fill="#FFD6A5" stroke="#111827" stroke-width="3"/>
+  <rect x="28" y="42" width="152" height="54" rx="27" fill="#FFF1C2" stroke="#111827" stroke-width="3"/>
+  <!-- D-Pad -->
+  <path d="M62 57V81M50 69H74" stroke="#111827" stroke-width="6" stroke-linecap="round"/>
+  <!-- Arcade Buttons -->
+  <circle cx="134" cy="74" r="8" fill="#FED8EC" stroke="#111827" stroke-width="2.5"/>
+  <circle cx="152" cy="62" r="8" fill="#B7EDF7" stroke="#111827" stroke-width="2.5"/>
+  <text x="104" y="30" text-anchor="middle" font-family="monospace" font-weight="800" font-size="12" fill="#111827">LEVEL UP YOUR CSS &amp; JS</text>
+</svg>

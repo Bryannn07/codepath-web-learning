@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- Mentori Sidebar Shell -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning Modules | CODEPATH</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/dashboard.css" />
+  <link rel="stylesheet" href="../../css/workspace-shell.css" />
+</head>
+<body class="glass-page" data-shell="mentori" data-root="../.." data-page="modules">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to learning modules</a>
+
+  <div class="mentori-shell">
+    <!-- Bar Atas Mudah Alih (< 1024px) -->
+    <header id="mentori-mobile-bar"></header>
+
+    <!-- Sidebar Kiri Ala Mentori (Desktop) -->
+    <aside id="mentori-sidebar"></aside>
+
+    <!-- Kanvas Ruang Kerja Kanan -->
+    <main id="main-content" class="mentori-workspace">
+
+      <div class="mentori-banner" role="status">
+        <div class="mentori-banner-text">
+          <strong id="modules-banner-stat">Complete Curriculum · 20 Interactive Chapters</strong>
+          <span>Follow modules 01 to 04 in sequence to unlock all 8 developer badges.</span>
+          <a class="mentori-banner-link" id="modules-banner-cta" href="html/html-tutorial.html">Continue Next Chapter</a>
+        </div>
+        <button type="button" class="mentori-banner-close" data-dismiss-banner="modules_tip" aria-label="Dismiss tip banner">✕</button>
+      </div>
+
+      <div class="mentori-page-header">
+        <div>
+          <h1 class="mentori-page-title" tabindex="-1">Learning Modules</h1>
+          <p class="mentori-page-sub">
+            Structured visual tutorials with interactive code previews, playgrounds, and instant quizzes.
+          </p>
+        </div>
+        <a class="mentori-cta-dark" id="modules-primary-cta" href="html/html-tutorial.html">
+          <span>+ Continue Learning</span>
+        </a>
+      </div>
+
+      <div class="mentori-toolbar">
+        <div class="mentori-tabs" role="toolbar" aria-label="Filter learning modules">
+          <button type="button" class="mentori-tab-btn" data-module-filter="all" aria-pressed="true">All Modules (4)</button>
+          <button type="button" class="mentori-tab-btn" data-module-filter="core" aria-pressed="false">HTML &amp; CSS</button>
+          <button type="button" class="mentori-tab-btn" data-module-filter="interactive" aria-pressed="false">JavaScript</button>
+          <button type="button" class="mentori-tab-btn" data-module-filter="capstone" aria-pressed="false">Capstone Project</button>
+        </div>
+
+        <div class="mentori-view-toggle" role="group" aria-label="Switch layout view">
+          <button type="button" class="mentori-view-btn" data-view-mode="grid" aria-pressed="true" aria-label="Grid view" title="Grid view">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+            </svg>
+          </button>
+          <button type="button" class="mentori-view-btn" data-view-mode="list" aria-pressed="false" aria-label="List view" title="List view">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="8" y1="6" x2="21" y2="6"></line>
+              <line x1="8" y1="12" x2="21" y2="12"></line>
+              <line x1="8" y1="18" x2="21" y2="18"></line>
+              <line x1="3" y1="6" x2="3.01" y2="6"></line>
+              <line x1="3" y1="12" x2="3.01" y2="12"></line>
+              <line x1="3" y1="18" x2="3.01" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <section aria-label="Module directory">
+        <div class="mentori-courses-grid" id="modules-hub-grid"></div>
+      </section>
+
+      <footer id="mentori-footer"></footer>
+    </main>
+  </div>
+
+  <script src="../../js/main.js"></script>
+  <script src="../../js/dashboard.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<!-- Cards -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard | CODEPATH</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/dashboard.css" />
+  <link rel="stylesheet" href="../../css/workspace-shell.css" />
+</head>
+<body class="dash-bento-page" data-shell="mentori" data-root="../.." data-page="dashboard" data-dash-theme="codepath-pastel" data-dash-tone="light">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to dashboard content</a>
+
+  <!-- Dark Glass Auto-Blend -->
+  <div class="dash-bg-stage" aria-hidden="true">
+    <div class="dash-bg-photo" id="dash-bg-photo"></div>
+    <div class="dash-bg-veil" id="dash-bg-veil"></div>
+    <div class="dash-bg-orbs">
+      <span class="dash-orb dash-orb-1"></span>
+      <span class="dash-orb dash-orb-2"></span>
+      <span class="dash-orb dash-orb-3"></span>
+    </div>
+  </div>
+
+  <!-- Mentori Sidebar Shell -->
+  <div class="mentori-shell dash-mentori-shell">
+    <!-- Bar Atas Mudah Alih (< 1024px) -->
+    <header id="mentori-mobile-bar"></header>
+
+    <aside id="mentori-sidebar"></aside>
+
+    <!-- Kanvas Utama Dashboard Bento -->
+    <main id="main-content" class="mentori-workspace dash-mentori-workspace">
+
+      <header class="bento-topbar">
+        <div class="bento-brand-group">
+          <div class="bento-greeting-text">
+            <h1 class="bento-hello" tabindex="-1">Hello, <span id="dash-user-name">Student</span>!</h1>
+            <p class="bento-subtitle" id="dash-subtitle">Explore your learning progress, interactive tutorials, and quiz activity</p>
+          </div>
+        </div>
+
+        <div class="bento-top-controls">
+          <!-- Kotak Carian Pantas Modul & Bab -->
+          <div class="bento-search-wrap">
+            <label for="dash-search-input" class="visually-hidden">Search modules, chapters, or quizzes</label>
+            <input
+              type="search"
+              id="dash-search-input"
+              class="bento-search-input"
+              placeholder="Search HTML, CSS, JS, quiz..."
+              autocomplete="off"
+            />
+            <button type="button" class="bento-search-btn" id="dash-search-btn" aria-label="Run search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+            <div class="bento-search-results" id="dash-search-results" hidden role="listbox" aria-label="Search results"></div>
+          </div>
+
+          <!-- Butang Buka Customize Studio -->
+          <button
+            type="button"
+            class="bento-icon-circle bento-customize-trigger"
+            id="open-customize-btn"
+            aria-label="Customize dashboard theme and background"
+            title="Customize Theme & Background"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="13.5" cy="6.5" r="1.5"></circle>
+              <circle cx="17.5" cy="10.5" r="1.5"></circle>
+              <circle cx="8.5" cy="7.5" r="1.5"></circle>
+              <circle cx="6.5" cy="12.5" r="1.5"></circle>
+              <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path>
+            </svg>
+            <span class="bento-dot-indicator" aria-hidden="true"></span>
+          </button>
+
+          <a
+            href="../user/progress.html"
+            class="bento-icon-circle"
+            aria-label="View unlocked badges and progress"
+            title="My Badges & Progress"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+            <span class="bento-badge-count" id="topbar-badge-count" aria-hidden="true">0</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Grid Utama 3 Baris Bento -->
+      <div class="bento-main">
+
+          <section class="bento-kpi-row" aria-label="Key learning metrics">
+            <!-- KPI 1: Overall Progress -->
+            <article class="bento-card bento-kpi-card">
+              <div class="bento-kpi-meta">
+                <span class="bento-kpi-label">Overall progress</span>
+                <strong class="bento-kpi-value" id="kpi-overall">0%</strong>
+              </div>
+              <div class="kpi-mini-bars" id="kpi-mini-bars" aria-hidden="true">
+                <span style="--bar-h:42%"></span>
+                <span style="--bar-h:68%"></span>
+                <span style="--bar-h:52%"></span>
+                <span style="--bar-h:85%"></span>
+                <span style="--bar-h:35%"></span>
+              </div>
+            </article>
+
+            <!-- KPI 2: Chapters Done -->
+            <article class="bento-card bento-kpi-card">
+              <div class="bento-kpi-leading">
+                <span class="bento-kpi-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                  </svg>
+                </span>
+                <div class="bento-kpi-meta">
+                  <span class="bento-kpi-label">Chapters done</span>
+                  <strong class="bento-kpi-value" id="kpi-chapters">0 / 20</strong>
+                </div>
+              </div>
+              <svg class="kpi-sparkline" viewBox="0 0 72 34" fill="none" aria-hidden="true">
+                <path d="M4 28 C16 26, 22 14, 34 16 C46 18, 54 6, 68 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </article>
+
+            <!-- KPI 3: Playground Runs -->
+            <article class="bento-card bento-kpi-card">
+              <div class="bento-kpi-leading">
+                <span class="bento-kpi-icon bento-kpi-icon-warm" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  </svg>
+                </span>
+                <div class="bento-kpi-meta">
+                  <span class="bento-kpi-label">Playground runs</span>
+                  <strong class="bento-kpi-value" id="kpi-runs">0</strong>
+                </div>
+              </div>
+            </article>
+
+            <article class="bento-card bento-kpi-card bento-kpi-accent">
+              <div class="bento-kpi-meta">
+                <span class="bento-kpi-label">Quiz average</span>
+                <strong class="bento-kpi-value" id="kpi-avg-score">—</strong>
+              </div>
+              <svg class="kpi-wave-accent" viewBox="0 0 84 36" fill="none" aria-hidden="true">
+                <path d="M4 28 C14 6, 22 6, 30 22 C38 36, 48 34, 56 16 C64 4, 72 10, 80 18" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" />
+              </svg>
+            </article>
+          </section>
+
+          <section class="bento-mid-row" aria-label="Learning analytics and student summary">
+
+            <article class="bento-card bento-activity-card">
+              <div class="bento-card-head">
+                <div class="bento-title-inline">
+                  <h2>Learning Activity</h2>
+                  <span class="bento-status-pill" id="dash-status-pill">On track</span>
+                </div>
+                <label for="dash-module-focus" class="visually-hidden">Filter activity by module</label>
+                <select id="dash-module-focus" class="bento-select">
+                  <option value="all">All Modules</option>
+                  <option value="html">01 · HTML Basics</option>
+                  <option value="css">02 · CSS Styling</option>
+                  <option value="javascript">03 · JS Fundamentals</option>
+                  <option value="project">04 · Build a Site</option>
+                </select>
+              </div>
+
+              <div class="bento-submetrics">
+                <div class="bento-submetric-box">
+                  <span class="submetric-label" id="submetric-1-label">Course Completion</span>
+                  <div class="submetric-row">
+                    <strong class="submetric-val" id="submetric-1-val">0%</strong>
+                    <span class="delta-pill delta-up" id="submetric-1-pill">0/20 ch</span>
+                  </div>
+                </div>
+                <div class="bento-submetric-box">
+                  <span class="submetric-label" id="submetric-2-label">Game Blitz Best</span>
+                  <div class="submetric-row">
+                    <strong class="submetric-val" id="submetric-2-val">0 pts</strong>
+                    <span class="delta-pill delta-warm" id="submetric-2-pill">Quiz: 0</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bento-wave-wrap">
+                <svg id="dash-activity-svg" class="bento-wave-svg" viewBox="0 0 460 118" preserveAspectRatio="none" role="img" aria-label="Module progress wave chart">
+                  <defs>
+                    <linearGradient id="dashWaveFill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="var(--dash-accent)" stop-opacity="0.34" />
+                      <stop offset="100%" stop-color="var(--dash-accent)" stop-opacity="0.02" />
+                    </linearGradient>
+                  </defs>
+                  <path id="dash-wave-area" d="" fill="url(#dashWaveFill)" />
+                  <path id="dash-wave-line" d="" fill="none" stroke="var(--dash-accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                  <g id="dash-wave-points"></g>
+                </svg>
+                <div class="bento-wave-labels">
+                  <span>HTML Basics</span>
+                  <span>CSS Styling</span>
+                  <span>JS Logic</span>
+                  <span>Build Site</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="bento-card bento-gauge-card">
+              <div class="bento-gauge-head">
+                <h2>Course Readiness</h2>
+                <span class="bento-muted-label">Combined progress &amp; quiz score</span>
+                <strong class="bento-gauge-big" id="gauge-big-value">0%</strong>
+                <p class="bento-gauge-note" id="gauge-note">Complete chapters &amp; quizzes to reach 100% Web Dev Ready.</p>
+              </div>
+              <div class="bento-gauge-dial">
+                <svg viewBox="0 0 220 124" class="gauge-svg" role="img" aria-label="Course readiness gauge">
+                  <!-- Latar belakang lengkung -->
+                  <path
+                    d="M 24 108 A 86 86 0 0 1 196 108"
+                    fill="none"
+                    stroke="var(--dash-gauge-track)"
+                    stroke-width="20"
+                    stroke-linecap="round"
+                  />
+                  <!-- Lengkung kemajuan aktif -->
+                  <path
+                    id="gauge-arc-fill"
+                    d="M 24 108 A 86 86 0 0 1 196 108"
+                    fill="none"
+                    stroke="var(--dash-accent)"
+                    stroke-width="20"
+                    stroke-linecap="round"
+                    stroke-dasharray="270.18"
+                    stroke-dashoffset="270.18"
+                  />
+
+                  <line id="gauge-needle" x1="110" y1="36" x2="110" y2="12" stroke="var(--dash-ink)" stroke-width="2.6" stroke-linecap="round" />
+                </svg>
+                <span class="gauge-center-pct" id="gauge-center-pct">0%</span>
+              </div>
+            </article>
+
+            <!-- Kad Kanan: Ringkasan Profil Pelajar -->
+            <article class="bento-card bento-profile-card">
+              <button
+                type="button"
+                class="profile-avatar-btn"
+                id="profile-avatar-trigger"
+                title="Click to change profile avatar"
+                aria-label="Change profile avatar"
+              >
+                <img id="dash-profile-avatar" src="../../assets/images/profile/avatar-1.svg" alt="Student profile avatar" width="76" height="76" />
+                <span class="avatar-edit-pill" aria-hidden="true">✎</span>
+              </button>
+              <h2 class="profile-card-name" id="dash-profile-fullname">Bryan Jailis</h2>
+              <p class="profile-card-email" id="dash-profile-email">demo@codepath.edu</p>
+
+              <div class="profile-mini-stats">
+                <div>
+                  <span>Chapters</span>
+                  <strong id="profile-stat-chapters">0</strong>
+                </div>
+                <div>
+                  <span>Quizzes</span>
+                  <strong id="profile-stat-quizzes">0</strong>
+                </div>
+                <div>
+                  <span>Badges</span>
+                  <strong id="profile-stat-badges">0</strong>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <section class="bento-bottom-row" aria-label="Continue learning, recent quiz scores, and workspace customization">
+
+            <article class="bento-card bento-modules-card">
+              <div class="bento-continue-copy" id="dash-continue-host">
+
+              </div>
+
+              <div class="module-deck" id="dash-module-deck" aria-label="Quick launch learning modules">
+
+              </div>
+            </article>
+
+            <article class="bento-card bento-feed-card">
+              <div class="bento-card-head">
+                <h2>Recent Quizzes</h2>
+                <a href="../user/progress.html" class="bento-text-link">View all →</a>
+              </div>
+              <div class="bento-feed-list" id="dash-quiz-summary">
+
+              </div>
+            </article>
+
+            <article class="bento-card bento-security-card">
+              <div class="security-icon-badge" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
+              </div>
+              <h2>Personalize &amp; Safe</h2>
+              <p>Switch themes, upload a transparent background, or update your password.</p>
+              <div class="security-card-actions">
+                <button type="button" class="bento-pill-btn bento-pill-accent" id="card-customize-btn">Customize Studio</button>
+                <a href="../user/profile.html" class="bento-text-link">Account &amp; Password →</a>
+              </div>
+            </article>
+          </section>
+      </div>
+
+      <footer id="mentori-footer"></footer>
+    </main>
+  </div>
+
+  <!-- Dark Glass Auto-Blend -->
+  <dialog id="customize-dialog" class="customize-dialog" aria-labelledby="customize-dialog-title">
+    <div class="customize-header">
+      <div>
+        <span class="customize-eyebrow">Live Workspace Studio</span>
+        <h2 id="customize-dialog-title">Customize Dashboard</h2>
+      </div>
+      <button type="button" class="bento-icon-circle" id="close-customize-btn" aria-label="Close customize studio">✕</button>
+    </div>
+
+    <div class="customize-body">
+
+      <section class="customize-section">
+        <h3>1. Theme &amp; Accent Color</h3>
+        <div class="theme-swatch-grid" role="group" aria-label="Dashboard theme presets">
+          <button type="button" class="theme-swatch" data-theme-preset="codepath-pastel" aria-pressed="true">
+            <span class="swatch-preview" style="background:linear-gradient(135deg,#FED8EC,#B7EDF7,#FFD6A5);"></span>
+            <span>CODEPATH Pastel</span>
+          </button>
+          <button type="button" class="theme-swatch" data-theme-preset="sage-carlic" aria-pressed="false">
+            <span class="swatch-preview" style="background:linear-gradient(135deg,#EAEBE6,#5D7A68,#2D4538);"></span>
+            <span>Sage Minimal</span>
+          </button>
+          <button type="button" class="theme-swatch" data-theme-preset="ocean-glass" aria-pressed="false">
+            <span class="swatch-preview" style="background:linear-gradient(135deg,#E0F2FE,#38BDF8,#0284C7);"></span>
+            <span>Ocean Glass</span>
+          </button>
+          <button type="button" class="theme-swatch" data-theme-preset="sunset-peach" aria-pressed="false">
+            <span class="swatch-preview" style="background:linear-gradient(135deg,#FFEDD5,#FDBA74,#EA580C);"></span>
+            <span>Sunset Peach</span>
+          </button>
+          <button type="button" class="theme-swatch" data-theme-preset="midnight-cyber" aria-pressed="false">
+            <span class="swatch-preview" style="background:linear-gradient(135deg,#0F172A,#1E293B,#38BDF8);"></span>
+            <span>Midnight Glass</span>
+          </button>
+        </div>
+
+        <div class="custom-color-row">
+          <label for="custom-accent-picker">Custom Accent Color</label>
+          <div class="color-picker-wrap">
+            <input type="color" id="custom-accent-picker" value="#4B7B8F" />
+            <span id="custom-accent-hex">#4B7B8F</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="customize-section">
+        <h3>2. Background Wallpaper</h3>
+        <div class="bg-preset-grid" role="group" aria-label="Background wallpaper presets">
+          <button type="button" class="bg-preset-btn" data-bg-preset="none" aria-pressed="true">
+            <span class="bg-thumb bg-thumb-mesh"></span>
+            <span>Clean Mesh</span>
+          </button>
+          <button type="button" class="bg-preset-btn" data-bg-preset="it-hologram" aria-pressed="false">
+            <span class="bg-thumb" style="background-image:url('../../assets/images/homepage/hero-it-bg.jpg');"></span>
+            <span>IT Hologram</span>
+          </button>
+          <button type="button" class="bg-preset-btn" data-bg-preset="coding-desk" aria-pressed="false">
+            <span class="bg-thumb" style="background-image:url('../../assets/images/banners/onboarding-desk.jpg');"></span>
+            <span>Pastel Desk</span>
+          </button>
+          <button type="button" class="bg-preset-btn" data-bg-preset="css-studio" aria-pressed="false">
+            <span class="bg-thumb" style="background-image:url('../../assets/images/banners/css-styling.jpg');"></span>
+            <span>CSS Studio</span>
+          </button>
+          <button type="button" class="bg-preset-btn" data-bg-preset="js-launch" aria-pressed="false">
+            <span class="bg-thumb" style="background-image:url('../../assets/images/banners/capstone-launch.jpg');"></span>
+            <span>Glass Launch</span>
+          </button>
+        </div>
+
+        <div class="upload-row">
+          <label class="bento-pill-btn bento-pill-outline upload-label" for="bg-upload-input">
+            Upload Your Own Background
+          </label>
+          <input type="file" id="bg-upload-input" accept="image/*" class="visually-hidden" />
+          <button type="button" class="bento-text-link" id="clear-bg-upload-btn" hidden>Remove photo</button>
+        </div>
+      </section>
+
+      <section class="customize-section">
+        <div class="customize-section-head">
+          <h3>3. Transparent Glass &amp; Auto-Blend</h3>
+          <span class="autoblend-status-chip" id="autoblend-status-chip">Auto: Light Text Contrast</span>
+        </div>
+
+        <div class="tone-mode-group" role="group" aria-label="Text contrast blend mode">
+          <button type="button" class="tone-mode-btn" data-tone-mode="auto" aria-pressed="true">Auto-Blend</button>
+          <button type="button" class="tone-mode-btn" data-tone-mode="light" aria-pressed="false">Light Glass</button>
+          <button type="button" class="tone-mode-btn" data-tone-mode="dark" aria-pressed="false">Dark Glass</button>
+        </div>
+
+        <div class="slider-control">
+          <div class="slider-label-row">
+            <label for="slider-glass-opacity">Card Glass Transparency</label>
+            <span id="val-glass-opacity">76%</span>
+          </div>
+          <input type="range" id="slider-glass-opacity" min="45" max="94" value="76" />
+        </div>
+
+        <div class="slider-control">
+          <div class="slider-label-row">
+            <label for="slider-bg-blur">Backdrop Blur Intensity</label>
+            <span id="val-bg-blur">18px</span>
+          </div>
+          <input type="range" id="slider-bg-blur" min="4" max="28" value="18" />
+        </div>
+
+        <div class="slider-control">
+          <div class="slider-label-row">
+            <label for="slider-bg-visibility">Background Photo Visibility</label>
+            <span id="val-bg-visibility">65%</span>
+          </div>
+          <input type="range" id="slider-bg-visibility" min="20" max="100" value="65" />
+        </div>
+      </section>
+
+      <!-- Seksyen D: Tukar Avatar Profil -->
+      <section class="customize-section">
+        <h3>4. Profile Avatar</h3>
+        <div class="avatar-picker-row">
+          <button type="button" class="avatar-choice" data-avatar-choice="avatar-1.svg" aria-label="Choose Avatar 1">
+            <img src="../../assets/images/profile/avatar-1.svg" alt="" width="44" height="44" />
+          </button>
+          <button type="button" class="avatar-choice" data-avatar-choice="avatar-2.svg" aria-label="Choose Avatar 2">
+            <img src="../../assets/images/profile/avatar-2.svg" alt="" width="44" height="44" />
+          </button>
+          <button type="button" class="avatar-choice" data-avatar-choice="avatar-3.svg" aria-label="Choose Avatar 3">
+            <img src="../../assets/images/profile/avatar-3.svg" alt="" width="44" height="44" />
+          </button>
+          <button type="button" class="avatar-choice" data-avatar-choice="avatar-4.svg" aria-label="Choose Avatar 4">
+            <img src="../../assets/images/profile/avatar-4.svg" alt="" width="44" height="44" />
+          </button>
+          <label class="avatar-upload-btn" for="avatar-upload-input" title="Upload custom profile photo">
+            <span>+ Photo</span>
+            <input type="file" id="avatar-upload-input" accept="image/*" class="visually-hidden" />
+          </label>
+        </div>
+      </section>
+    </div>
+
+    <div class="customize-footer">
+      <button type="button" class="bento-pill-btn bento-pill-ghost" id="reset-customize-btn">Reset to Default</button>
+      <button type="button" class="bento-pill-btn bento-pill-accent" id="done-customize-btn">Save &amp; Done</button>
+    </div>
+  </dialog>
+
+  <script src="../../js/main.js"></script>
+  <script src="../../js/dashboard.js"></script>
+</body>
+</html>
+

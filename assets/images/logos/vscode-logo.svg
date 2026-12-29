@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Code Editor Logo">
+  <defs>
+    <linearGradient id="vsbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2FBFF"/>
+      <stop offset="100%" stop-color="#B7EDF7"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#vsbg)" stroke="rgba(255,255,255,0.9)" stroke-width="2"/>
+  <path d="M42.5 14L25.5 29.8 17.8 23.8 14 25.8v12.4l3.8 2 7.7-6L42.5 50l7.5-3.6V17.6L42.5 14zm0 25.4L31.4 32l11.1-7.4v14.8z" fill="#007ACC"/>
+</svg>

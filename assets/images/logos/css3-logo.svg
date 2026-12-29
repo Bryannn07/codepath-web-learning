@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CSS3 Logo">
+  <defs>
+    <linearGradient id="c3bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0FBFF"/>
+      <stop offset="100%" stop-color="#B7EDF7"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#c3bg)" stroke="rgba(255,255,255,0.9)" stroke-width="2"/>
+  <path d="M17 13h30l-2.7 30.4L32 47l-12.3-3.6L17 13z" fill="#1572B6"/>
+  <path d="M32 44.4l9.9-2.8 2.3-25.8H32v28.6z" fill="#33A9DC"/>
+  <path d="M32 26.5h-4.8l-.3-3.7H32v-3.7h-9.3l.3 3.7.9 11.1H32v-3.7h-4.5l-.3-3.7H32zm0 9.8l-4.2-1.1-.3-3h-3.7l.5 5.8 7.7 2.1v-3.8z" fill="#EBEBEB"/>
+  <path d="M32 26.5v3.7h4.5l-.4 4.9-4.1 1.2v3.8l7.7-2.1 1.1-12.6.2-2.6.3-3.7H32v3.7h5.2l-.3 3.7H32z" fill="#FFFFFF"/>
+</svg>

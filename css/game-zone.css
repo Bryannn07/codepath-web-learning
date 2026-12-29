@@ -1,0 +1,165 @@
+/* Dashboard */
+
+.brutal-hero {
+  background: linear-gradient(135deg, rgba(255, 214, 165, 0.58) 0%, rgba(254, 216, 236, 0.48) 55%, rgba(183, 237, 247, 0.45) 100%);
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.85);
+  padding-block: 2.35rem;
+}
+
+.brutal-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.65rem;
+  align-items: center;
+}
+
+@media (min-width: 860px) {
+  .brutal-hero-grid {
+    grid-template-columns: 1.25fr 0.75fr;
+  }
+}
+
+.sticker-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.36rem 0.92rem;
+  background: linear-gradient(135deg, rgba(183, 237, 247, 0.92), rgba(255, 255, 255, 0.88));
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  outline: 1px solid rgba(17, 24, 39, 0.12);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.brutal-arcade-shell {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.84) 0%, rgba(254, 216, 236, 0.56) 52%, rgba(255, 214, 165, 0.48) 100%);
+  border: var(--border-glass);
+  outline: 1px solid rgba(17, 24, 39, 0.08);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  padding: 1.85rem;
+  margin-block: 2.25rem;
+}
+
+.blitz-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1.15rem;
+  background: rgba(17, 24, 39, 0.90);
+  color: #FFFFFF;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  margin-bottom: 1.2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.blitz-prompt-box {
+  background: rgba(255, 255, 255, 0.90);
+  border: var(--border-glass);
+  outline: 1px solid rgba(17, 24, 39, 0.08);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 1.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.blitz-choices-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .blitz-choices-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.brutal-choice-btn {
+  padding: 0.92rem 1.1rem;
+  text-align: left;
+  background: linear-gradient(145deg, #FFF7D6 0%, var(--color-btn) 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  outline: 1px solid rgba(17, 24, 39, 0.14);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  cursor: pointer;
+  transition: all 180ms var(--ease-fluid);
+}
+
+.brutal-choice-btn:hover:not(:disabled) {
+  background: linear-gradient(145deg, #FFF3C4 0%, var(--color-btn-hover) 100%);
+  box-shadow: var(--shadow-md);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .brutal-choice-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+  }
+  .brutal-choice-btn:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+}
+
+.brutal-choice-btn.is-hit {
+  background: linear-gradient(145deg, #E7FFE2, var(--color-success));
+  color: var(--color-success-ink);
+}
+
+.brutal-choice-btn.is-miss {
+  background: linear-gradient(145deg, #FFE2E2, var(--color-error));
+  color: var(--color-error-ink);
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+@media (min-width: 680px) {
+  .games-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1020px) {
+  .games-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.external-game-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.86) 0%, rgba(255, 255, 255, 0.66) 100%);
+  border: var(--border-glass);
+  outline: 1px solid rgba(17, 24, 39, 0.08);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 1.45rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: transform 240ms var(--ease-fluid), box-shadow 240ms var(--ease-fluid);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .external-game-card:hover,
+  .external-game-card:focus-within {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+  }
+}
+

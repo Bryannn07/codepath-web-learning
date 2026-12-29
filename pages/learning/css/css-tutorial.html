@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<!-- Code Blocks & Progress Bars -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 02: CSS Styling Tutorial | CODEPATH</title>
+  <link rel="stylesheet" href="../../../css/style.css" />
+  <link rel="stylesheet" href="../../../css/tutorial.css" />
+</head>
+<body data-root="../../.." data-page="modules" data-tutorial-module="css">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to CSS tutorial chapters</a>
+
+  <header id="site-header"></header>
+
+  <section class="tutorial-hero">
+    <div class="container tutorial-hero-grid">
+      <div>
+        <div style="display:flex; align-items:center; gap:0.55rem; margin-bottom:0.55rem;">
+          <img src="../../../assets/images/logos/css3-logo.svg" alt="CSS3 Logo" width="38" height="38" />
+          <span class="badge">Module 02 · Learn Website Styling</span>
+        </div>
+        <h1 style="font-size:clamp(1.9rem, 3.5vw, 2.65rem); margin-block:0.35rem 0.4rem;" tabindex="-1">
+          CSS3 Styling: Colors, Layouts &amp; Responsive Design
+        </h1>
+        <p style="margin:0 0 1.15rem; color:var(--color-ink-muted); max-width:60ch;">
+          Turn plain HTML skeletons into visually cohesive interfaces using custom properties, the Box Model, Flexbox, CSS Grid, and smooth micro-interactions.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+          <a class="btn btn-component" href="../../playground/css-playground.html">&lt;/&gt; CSS Playground</a>
+          <a class="btn btn-white" href="../../quiz/css-quiz.html">Take CSS Quiz →</a>
+        </div>
+      </div>
+      <div class="visual-glass-frame">
+        <img src="../../../assets/images/banners/css-styling.jpg" alt="3D pastel glass color swatches and layout grids representing CSS3 styling" width="640" height="360" />
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="container tutorial-layout">
+    <!-- SIDEBAR KIRI -->
+    <aside class="tutorial-sidebar" aria-label="CSS chapters navigation">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.45rem;">
+        <strong style="font-family:var(--font-heading);">CSS Progress</strong>
+        <span id="sidebar-progress-label" style="font-family:var(--font-mono); font-size:0.76rem; font-weight:700;">0 / 5</span>
+      </div>
+      <div class="progress-track" aria-label="CSS module completion">
+        <div class="progress-fill" id="sidebar-progress-fill" style="width:0%;"></div>
+      </div>
+
+      <ol class="sidebar-chapter-list" id="sidebar-chapter-list"></ol>
+
+      <div style="display:flex; flex-direction:column; gap:0.5rem; padding-top:0.75rem; border-top:var(--border-ink);">
+        <a class="btn btn-sm btn-component" href="../../playground/css-playground.html">Practise in Playground</a>
+        <a class="btn btn-sm" href="../../quiz/css-quiz.html">Test Knowledge (10 Qs) →</a>
+        <a class="btn btn-sm btn-white" href="../javascript/js-tutorial.html">Next Module: JS →</a>
+      </div>
+    </aside>
+
+    <!-- KANDUNGAN UTAMA -->
+    <div class="tutorial-content-stack">
+
+      <section class="infographic-lab" aria-labelledby="css-infographic-heading">
+        <span class="badge">Interactive Box-Model Explorer</span>
+        <h2 id="css-infographic-heading" style="font-size:1.45rem; margin-block:0.5rem 0.45rem;">
+          Visualizing Margin, Border, Padding &amp; Content
+        </h2>
+        <p style="margin:0 0 1rem; color:var(--color-ink-muted); font-size:0.94rem;">
+          In CSS, every element is a rectangular box. Study the infographic below, then drag the live sliders to feel how <code>margin</code>, <code>padding</code>, and <code>border-radius</code> reshape an element in real time:
+        </p>
+
+        <figure style="margin:0 0 1.25rem;">
+          <img
+            src="../../../assets/images/css/css-box-model.svg"
+            alt="CSS Box Model infographic showing outer Margin, solid Border, inner Padding, and core Content dimensions"
+            width="760"
+            height="320"
+            style="width:100%; border-radius:12px;"
+          />
+          <figcaption style="font-size:0.82rem; color:var(--color-ink-subtle); margin-top:0.45rem;">
+            Visual Diagram: The four concentric layers of the CSS Box Model.
+          </figcaption>
+        </figure>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:0.85rem; margin-bottom:1rem;">
+          <label style="font-size:0.86rem; font-weight:700;">
+            Outer Margin (pink zone)
+            <input type="range" id="bm-margin" min="6" max="44" value="18" style="width:100%; accent-color:#111827;" />
+          </label>
+          <label style="font-size:0.86rem; font-weight:700;">
+            Inner Padding (cyan card)
+            <input type="range" id="bm-padding" min="8" max="48" value="20" style="width:100%; accent-color:#111827;" />
+          </label>
+          <label style="font-size:0.86rem; font-weight:700;">
+            Corner Border-Radius
+            <input type="range" id="bm-radius" min="0" max="32" value="12" style="width:100%; accent-color:#111827;" />
+          </label>
+        </div>
+
+        <div class="boxmodel-demo-outer" id="bm-outer">
+          <div class="boxmodel-demo-inner" id="bm-inner">
+            CONTENT BOX · Drag sliders above!
+          </div>
+        </div>
+        <code id="bm-code-readout" style="display:block; margin-top:0.75rem; padding:0.55rem 0.85rem; background:#181825; color:#CAFFBF; border-radius:8px; font-size:0.82rem;"></code>
+      </section>
+
+      <section class="video-frame-card" aria-labelledby="css-video-heading">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem;">
+          <span class="badge badge-white">Multimedia Video Lesson</span>
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+            <button
+              type="button"
+              class="btn btn-sm"
+              data-video-embed="https://www.youtube-nocookie.com/embed/OEV8gMkCHXQ"
+              data-video-caption="CSS in 100 Seconds: Selectors, Box Model & Cascade"
+              aria-pressed="true"
+            >
+              Video 1: CSS Core Concepts
+            </button>
+            <button
+              type="button"
+              class="btn btn-sm btn-white"
+              data-video-embed="https://www.youtube-nocookie.com/embed/K74l26pE4YA"
+              data-video-caption="CSS Flexbox Visual Guide in 8 Minutes"
+              aria-pressed="false"
+            >
+              Video 2: Flexbox Layout
+            </button>
+          </div>
+        </div>
+        <h2 id="css-video-heading" style="font-size:1.3rem; margin-block:0.65rem 0.2rem;">
+          <span id="tutorial-video-title">CSS in 100 Seconds: Selectors, Box Model &amp; Cascade</span>
+        </h2>
+        <div class="video-aspect">
+          <iframe
+            id="tutorial-video-iframe"
+            src="https://www.youtube-nocookie.com/embed/OEV8gMkCHXQ"
+            title="CSS3 Tutorial Video Lesson"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <details class="transcript-box">
+          <summary>Read Video Key Summary &amp; Accessible Transcript Notes</summary>
+          <p style="margin:0.65rem 0 0; color:var(--color-ink-muted);">
+            This visual guide covers how CSS rule sets target HTML elements using element, class (<code>.card</code>), and ID (<code>#hero</code>) selectors, how specificity resolves competing styles, and how Flexbox distributes horizontal and vertical space cleanly.
+          </p>
+        </details>
+      </section>
+
+      <!-- BAB 1 -->
+      <article class="chapter-card" id="css-1">
+        <div class="chapter-header-row">
+          <span class="badge">Chapter 01 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~5 min read</span>
+        </div>
+        <h2 class="chapter-title">1. Selectors, the Cascade &amp; Design Tokens</h2>
+        <div class="chapter-prose">
+          <p>
+            Instead of repeating raw hex codes across dozens of rules, professional stylesheets store shared colors, spacing, and shadows inside <strong>CSS Custom Properties</strong> (design tokens) declared on <code>:root</code>. Updating one variable updates the entire website consistently!
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>tokens.css</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-css-1">Copy Code</button>
+          </div>
+          <pre><code id="code-css-1">:root {
+  --color-brand: #B7EDF7;
+  --color-bg: #FED8EC;
+  --color-ink: #111827;
+  --color-btn: #FFF1C2;
+}
+
+.badge {
+  background-color: var(--color-brand);
+  color: var(--color-ink);
+  border: 2px solid var(--color-ink);
+}</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/css-playground.html?exercise=css-1">Try in CSS Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="css-1">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 2 -->
+      <article class="chapter-card" id="css-2">
+        <div class="chapter-header-row">
+          <span class="badge">Chapter 02 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~6 min read</span>
+        </div>
+        <h2 class="chapter-title">2. The CSS Box Model &amp; Spacing Rhythm</h2>
+        <div class="chapter-prose">
+          <p>
+            By default (<code>content-box</code>), adding <code>padding: 24px</code> to a <code>300px</code> wide box secretly expands its rendered width to <code>348px</code>—breaking columns! Applying <code>box-sizing: border-box</code> universally keeps padding and borders tucked neatly inside your declared width.
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>box-model.css</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-css-2">Copy Code</button>
+          </div>
+          <pre><code id="code-css-2">*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.lesson-card {
+  width: min(100%, 420px);
+  padding: 1.5rem;          /* Breathing room inside border */
+  margin-bottom: 1.25rem;   /* Space outside border */
+  border: 2px solid #111827;
+  box-shadow: 4px 4px 0 #111827;
+}</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/css-playground.html?exercise=css-2">Try in CSS Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="css-2">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 3 -->
+      <article class="chapter-card" id="css-3">
+        <div class="chapter-header-row">
+          <span class="badge">Chapter 03 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~5 min read</span>
+        </div>
+        <h2 class="chapter-title">3. Typography, Pastel Palettes &amp; WCAG Contrast</h2>
+        <div class="chapter-prose">
+          <p>
+            Pastel palettes look friendly and inviting, but pairing white text with light pastel backgrounds fails readability! Always pair high-luminance pastels (like <code>#FED8EC</code> or <code>#FFF1C2</code>) with deep ink typography (<code>#111827</code>) to exceed WCAG's <strong>4.5:1</strong> normal-text contrast benchmark, and use fluid <code>clamp()</code> sizing for responsive headings.
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>typography.css</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-css-3">Copy Code</button>
+          </div>
+          <pre><code id="code-css-3">h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.15;
+  color: #111827;
+}
+
+p {
+  max-width: 65ch; /* Ideal comfortable reading line length */
+  line-height: 1.65;
+}</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/css-playground.html?exercise=css-3">Try in CSS Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="css-3">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 4 -->
+      <article class="chapter-card" id="css-4">
+        <div class="chapter-header-row">
+          <span class="badge">Chapter 04 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~7 min read</span>
+        </div>
+        <h2 class="chapter-title">4. Modern Layouts: Flexbox &amp; CSS Grid</h2>
+        <div class="chapter-prose">
+          <p>
+            Use <strong>Flexbox</strong> for 1-dimensional rows or columns (like navigation bars and button groups) and <strong>CSS Grid</strong> for 2-dimensional card grids. With <code>repeat(auto-fit, minmax(260px, 1fr))</code>, cards wrap automatically across desktop, tablet, and phone screens!
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>responsive-grid.css</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-css-4">Copy Code</button>
+          </div>
+          <pre><code id="code-css-4">.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <a class="btn btn-sm btn-white" href="../../playground/css-playground.html?exercise=css-4">Try in CSS Playground →</a>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="css-4">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+
+      <!-- BAB 5 -->
+      <article class="chapter-card" id="css-5">
+        <div class="chapter-header-row">
+          <span class="badge">Chapter 05 of 05</span>
+          <span style="font-family:var(--font-mono); font-size:0.8rem;">~6 min read</span>
+        </div>
+        <h2 class="chapter-title">5. Responsive Breakpoints &amp; Compositor Motion</h2>
+        <div class="chapter-prose">
+          <p>
+            Keep hover and press animations buttery-smooth by animating compositor-friendly properties (<code>transform</code> and <code>opacity</code>), and wrap spatial movement inside <code>@media (prefers-reduced-motion: no-preference)</code> so motion-sensitive learners stay comfortable.
+          </p>
+        </div>
+
+        <div class="code-window">
+          <div class="code-window-bar">
+            <span>micro-interaction.css</span>
+            <button type="button" class="btn btn-sm" data-copy-code="code-css-5">Copy Code</button>
+          </div>
+          <pre><code id="code-css-5">.cta-btn {
+  background: #FFF1C2;
+  border: 2px solid #111827;
+  box-shadow: 4px 4px 0 #111827;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cta-btn:hover  { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #111827; }
+  .cta-btn:active { transform: translate(3px, 3px);   box-shadow: 1px 1px 0 #111827; }
+}</code></pre>
+        </div>
+
+        <div class="chapter-footer-actions">
+          <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+            <a class="btn btn-sm btn-component" href="../../quiz/css-quiz.html">Take CSS Quiz Now →</a>
+            <a class="btn btn-sm btn-brand" href="../javascript/js-tutorial.html">Continue to JS Tutorial →</a>
+          </div>
+          <button type="button" class="btn btn-sm complete-chapter-btn" data-complete-chapter="css-5">○ Mark Chapter Complete</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="../../../js/main.js"></script>
+  <script src="../../../js/tutorial.js"></script>
+</body>
+</html>
+

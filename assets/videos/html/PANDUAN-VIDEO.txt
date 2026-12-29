@@ -1,0 +1,8 @@
+FOLDER VIDEO TUTORIAL (MEMBER 4)
+---------------------------------
+Secara lalai, setiap bab tutorial memaparkan video YouTube pendidikan pendek yang sepadan dengan topik bab tersebut.
+Jika ahli kumpulan ingin menggantikan atau menambah fail video tempatan (.mp4), simpan fail video di dalam folder:
+- assets/videos/html/
+- assets/videos/css/
+- assets/videos/javascript/
+dan kemas kini atribut `localVideo` dalam js/tutorial.js.

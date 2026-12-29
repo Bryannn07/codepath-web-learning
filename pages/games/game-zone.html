@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<!-- Cards -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coding Game Zone | CODEPATH</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/game-zone.css" />
+  <link rel="stylesheet" href="../../css/workspace-shell.css" />
+</head>
+<body data-shell="mentori" data-root="../.." data-page="games">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to coding games</a>
+
+  <div class="mentori-shell">
+    <header id="mentori-mobile-bar"></header>
+    <aside id="mentori-sidebar"></aside>
+
+    <main id="main-content" class="mentori-workspace">
+      <div class="mentori-banner" role="status">
+        <div class="mentori-banner-text">
+          <strong>Arcade Lab · Neobrutalism Mode Active!</strong>
+          <span>Score 50+ points in <strong>Tag &amp; Style Blitz</strong> to unlock the Game Zone Challenger badge.</span>
+        </div>
+        <button type="button" class="mentori-banner-close" data-dismiss-banner="games_tip" aria-label="Dismiss tip banner">✕</button>
+      </div>
+
+      <div class="mentori-page-header">
+        <div>
+          <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.3rem;">
+            <img src="../../assets/images/logos/css3-logo.svg" alt="CSS3" width="28" height="28" />
+            <img src="../../assets/images/logos/javascript-logo.svg" alt="JavaScript" width="28" height="28" />
+            <span class="sticker-tag">Arcade Lab · Interactive Game Zone</span>
+          </div>
+          <h1 class="mentori-page-title" tabindex="-1">Play Your Way to Clean Code.</h1>
+          <p class="mentori-page-sub">
+            Sharpen your HTML, CSS, and JavaScript reflexes in our built-in <strong>Tag &amp; Style Blitz</strong> arcade challenge, then explore legendary web-coding games curated from around the web!
+          </p>
+        </div>
+      </div>
+
+      <!-- Game Zone -->
+      <section class="brutal-arcade-shell" aria-labelledby="blitz-heading">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.85rem; margin-bottom:1rem;">
+          <div>
+            <span class="sticker-tag" style="background:#FFF1C2;">Built-In Mini Game · Unlock Badge at 50+ Pts</span>
+            <h2 id="blitz-heading" style="font-size:1.65rem; margin:0.65rem 0 0;">CODEPATH Tag &amp; Style Blitz</h2>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+            <button type="button" class="btn" id="blitz-start-timed">⚡ Start 45s Blitz</button>
+            <button type="button" class="btn btn-white" id="blitz-start-relaxed">∞ Relaxed Untimed Mode</button>
+          </div>
+        </div>
+
+        <div class="blitz-hud" role="status" aria-live="polite">
+          <span>SCORE: <strong id="blitz-score" style="color:#FFF1C2;">0</strong></span>
+          <span>STREAK: <strong id="blitz-streak" style="color:#CAFFBF;">0x</strong></span>
+          <span>TIMER: <strong id="blitz-timer" style="color:#B7EDF7;">45s</strong></span>
+          <span>YOUR BEST: <strong id="blitz-best" style="color:#FFD6A5;">0</strong></span>
+        </div>
+
+        <div id="blitz-stage">
+          <div class="blitz-prompt-box" style="text-align:center;">
+            <h3 style="margin:0 0 0.35rem;">Ready to test your web-dev reflexes?</h3>
+            <p style="margin:0; color:var(--color-ink-muted);">
+              Press <strong>Start 45s Blitz</strong> (or <strong>Relaxed Untimed Mode</strong> for stress-free practice) above to launch!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="ext-games-heading">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.35rem;">
+          <div>
+            <span class="sticker-tag" style="background:#CAFFBF; transform:rotate(1deg);">External Web Coding Classics</span>
+            <h2 id="ext-games-heading" style="font-size:1.6rem; margin:0.65rem 0 0;">Curated Coding Games Directory</h2>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.5rem;" role="toolbar" aria-label="Filter external coding games">
+            <button type="button" class="btn btn-sm btn-brand" data-game-filter="all" aria-pressed="true">All Games (6)</button>
+            <button type="button" class="btn btn-sm btn-white" data-game-filter="layout" aria-pressed="false">CSS Layout</button>
+            <button type="button" class="btn btn-sm btn-white" data-game-filter="selectors" aria-pressed="false">Selectors</button>
+            <button type="button" class="btn btn-sm btn-white" data-game-filter="js" aria-pressed="false">JavaScript</button>
+          </div>
+        </div>
+
+        <div class="games-grid">
+          <article class="external-game-card" data-game-cat="layout">
+            <div>
+              <div style="display:flex; justify-content:space-between; margin-bottom:0.65rem;">
+                <span class="badge" style="background:#CAFFBF;">CSS Flexbox</span>
+                <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:700;">24 Levels</span>
+              </div>
+              <h3 style="font-size:1.3rem; margin-bottom:0.4rem;">Flexbox Froggy</h3>
+              <p style="margin:0; color:var(--color-ink-muted); font-size:0.92rem;">
+                Guide Froggy and friends onto their lilypads by writing real <code>justify-content</code>, <code>align-items</code>, and <code>flex-direction</code> rules.
+              </p>
+            </div>
+            <a class="btn" href="https://flexboxfroggy.com/" target="_blank" rel="noopener noreferrer">
+              Play Flexbox Froggy ↗
+            </a>
+          </article>
+
+          <article class="external-game-card" data-game-cat="layout">
+            <div>
+              <div style="display:flex; justify-content:space-between; margin-bottom:0.65rem;">
+                <span class="badge" style="background:#B7EDF7;">CSS Grid</span>
+                <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:700;">28 Levels</span>
+              </div>
+              <h3 style="font-size:1.3rem; margin-bottom:0.4rem;">Grid Garden</h3>
+              <p style="margin:0; color:var(--color-ink-muted); font-size:0.92rem;">
+                Water your carrot crops and poison weeds using <code>grid-column</code>, <code>grid-row</code>, and <code>grid-template</code> coordinates.
+              </p>
+            </div>
+            <a class="btn" href="https://cssgridgarden.com/" target="_blank" rel="noopener noreferrer">
+              Play Grid Garden ↗
+            </a>
+          </article>
+
+          <article class="external-game-card" data-game-cat="selectors">
+            <div>
+              <div style="display:flex; justify-content:space-between; margin-bottom:0.65rem;">
+                <span class="badge" style="background:#FFD6A5;">CSS Selectors</span>
+                <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:700;">32 Levels</span>
+              </div>
+              <h3 style="font-size:1.3rem; margin-bottom:0.4rem;">CSS Diner</h3>
+              <p style="margin:0; color:var(--color-ink-muted); font-size:0.92rem;">
+                Select plates, bento boxes, and apples on a dining table to master child, sibling, attribute, and <code>:nth-child()</code> selectors.
+              </p>
+            </div>
+            <a class="btn" href="https://flukeout.github.io/" target="_blank" rel="noopener noreferrer">
+              Play CSS Diner ↗
+            </a>
+          </article>
+
+          <article class="external-game-card" data-game-cat="layout">
+            <div>
+              <div style="display:flex; justify-content:space-between; margin-bottom:0.65rem;">
+                <span class="badge" style="background:#FED8EC;">Tower Defense</span>
+                <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:700;">12 Waves</span>
+              </div>
+              <h3 style="font-size:1.3rem; margin-bottom:0.4rem;">Flexbox Defense</h3>
+              <p style="margin:0; color:var(--color-ink-muted); font-size:0.92rem;">
+                Position defensive towers along strategic paths using CSS Flexbox alignment properties to stop incoming waves.
+              </p>
+            </div>
+            <a class="btn" href="http://www.flexboxdefense.com/" target="_blank" rel="noopener noreferrer">
+              Play Flexbox Defense ↗
+            </a>
+          </article>
+
+          <article class="external-game-card" data-game-cat="js">
+            <div>
+              <div style="display:flex; justify-content:space-between; margin-bottom:0.65rem;">
+                <span class="badge" style="background:#FFF1C2;">JS Events &amp; Logic</span>
+                <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:700;">18 Challenges</span>
+              </div>
+              <h3 style="font-size:1.3rem; margin-bottom:0.4rem;">Elevator Saga</h3>
+              <p style="margin:0; color:var(--color-ink-muted); font-size:0.92rem;">
+                Program building elevators in real JavaScript using event handlers, arrays, and state queues to transport passengers efficiently.
+              </p>
+            </div>
+            <a class="btn" href="https://play.elevatorsaga.com/" target="_blank" rel="noopener noreferrer">
+              Play Elevator Saga ↗
+            </a>
+          </article>
+
+          <article class="external-game-card" data-game-cat="js">
+            <div>
+              <div style="display:flex; justify-content:space-between; margin-bottom:0.65rem;">
+                <span class="badge" style="background:#CAFFBF;">JS Adventure</span>
+                <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:700;">RPG Quests</span>
+              </div>
+              <h3 style="font-size:1.3rem; margin-bottom:0.4rem;">CodeCombat</h3>
+              <p style="margin:0; color:var(--color-ink-muted); font-size:0.92rem;">
+                Type real JavaScript commands, loops, and conditionals to navigate heroes through dungeon puzzles and tactical challenges.
+              </p>
+            </div>
+            <a class="btn" href="https://codecombat.com/" target="_blank" rel="noopener noreferrer">
+              Play CodeCombat ↗
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <footer id="mentori-footer"></footer>
+    </main>
+  </div>
+
+  <script src="../../js/main.js"></script>
+  <script src="../../js/game-zone.js"></script>
+</body>
+</html>
+

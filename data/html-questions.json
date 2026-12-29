@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "question": "Which declaration must appear on the very first line of an HTML5 document to enable standards mode?",
+    "options": ["<!DOCTYPE html>", "<html version=\"5\">", "<meta html5=\"true\">", "<doctype xml>"],
+    "answer": 0,
+    "explanation": "<!DOCTYPE html> tells browsers to render the document in modern HTML5 standards mode instead of legacy quirks mode."
+  },
+  {
+    "id": 2,
+    "question": "Which semantic landmark element should wrap the unique primary content of a webpage (and appear only once per page)?",
+    "options": ["<section>", "<div id=\"content\">", "<main>", "<article>"],
+    "answer": 2,
+    "explanation": "A page should contain one <main> landmark so assistive technologies and skip links can jump straight to the primary content."
+  },
+  {
+    "id": 3,
+    "question": "Why should every <img> element include an alt attribute?",
+    "options": [
+      "It makes the image file size smaller",
+      "Screen readers announce alt text to visually impaired users (and alt=\"\" hides purely decorative graphics)",
+      "It converts PNG images into SVG automatically",
+      "Browsers refuse to render images without alt"
+    ],
+    "answer": 1,
+    "explanation": "Informative images require descriptive alt text for screen-reader users, while decorative images use alt=\"\" so they are skipped cleanly."
+  },
+  {
+    "id": 4,
+    "question": "How do you properly associate a <label> with an <input id=\"user-email\"> for accessibility and voice control?",
+    "options": [
+      "<label name=\"user-email\">",
+      "<label target=\"#user-email\">",
+      "<label for=\"user-email\">",
+      "<label aria-input=\"user-email\">"
+    ],
+    "answer": 2,
+    "explanation": "Matching the label's for attribute with the input's id programmatically binds them and enlarges the clickable tap target."
+  },
+  {
+    "id": 5,
+    "question": "Which <meta> tag in <head> ensures responsive layouts scale properly to a mobile phone's actual screen width?",
+    "options": [
+      "<meta name=\"mobile\" content=\"yes\">",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+      "<meta charset=\"UTF-8\">",
+      "<meta http-equiv=\"responsive\" content=\"1\">"
+    ],
+    "answer": 1,
+    "explanation": "The viewport meta tag instructs mobile browsers to match layout width to device-width rather than shrinking a 980px desktop canvas."
+  },
+  {
+    "id": 6,
+    "question": "Which element provides an accessible title and summary directly inside a <table>?",
+    "options": ["<caption>", "<figcaption>", "<legend>", "<summary>"],
+    "answer": 0,
+    "explanation": "<caption> must be the first child of <table> and gives screen readers an explicit title for the tabular data."
+  },
+  {
+    "id": 7,
+    "question": "When a page contains both a top site bar and a footer menu of links, how do you help screen readers distinguish the two <nav> landmarks?",
+    "options": [
+      "Give each <nav> a distinct aria-label such as \"Primary\" and \"Footer\"",
+      "Replace the second <nav> with <table>",
+      "Put both inside <head>",
+      "Add tabindex=\"1\" to the top nav"
+    ],
+    "answer": 0,
+    "explanation": "Giving multiple <nav> landmarks unique aria-label values (without repeating the word 'navigation') lets users distinguish them in landmark lists."
+  },
+  {
+    "id": 8,
+    "question": "Which input type automatically validates email syntax and brings up an @-friendly keyboard on smartphones?",
+    "options": ["type=\"text\"", "type=\"mail\"", "type=\"email\"", "type=\"address\""],
+    "answer": 2,
+    "explanation": "<input type=\"email\"> provides built-in format checking and displays an email-optimized virtual keyboard on mobile devices."
+  },
+  {
+    "id": 9,
+    "question": "Which child element supplies synchronized text captions inside an HTML5 <video> element?",
+    "options": ["<subtitle>", "<caption src=\"...\">", "<track kind=\"captions\" ...>", "<audio-text>"],
+    "answer": 2,
+    "explanation": "<track kind=\"captions\" src=\"captions.vtt\" srclang=\"en\"> attaches WebVTT closed captions to native HTML5 video."
+  },
+  {
+    "id": 10,
+    "question": "Which heading order follows accessible HTML hierarchy best?",
+    "options": [
+      "<h1> Page Title -> <h4> Card Title -> <h2> Intro",
+      "<h1> Page Title -> <h2> Section Heading -> <h3> Card Heading",
+      "<h3> Page Title -> <h1> Big Quote -> <h5> Footer",
+      "Using <div class=\"heading\"> everywhere instead of <h1-h6>"
+    ],
+    "answer": 1,
+    "explanation": "Sequential headings (<h1> -> <h2> -> <h3>) build a logical document outline without skipped levels."
+  }
+]

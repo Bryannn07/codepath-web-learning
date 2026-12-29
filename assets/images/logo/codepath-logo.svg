@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" role="img" aria-label="CODEPATH Logo">
+  <rect x="2" y="4" width="44" height="34" rx="8" fill="#111827" transform="translate(2 2)"/>
+  <rect x="2" y="4" width="44" height="34" rx="8" fill="#B7EDF7" stroke="#111827" stroke-width="2.5"/>
+  <path d="M18 15L11 21L18 27M30 15L37 21L30 27M26 13L22 29" fill="none" stroke="#111827" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="28" font-family="'Space Grotesk', system-ui, sans-serif" font-size="21" font-weight="700" fill="#111827" letter-spacing="-0.5">CODEPATH</text>
+</svg>

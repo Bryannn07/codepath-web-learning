@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<!-- CODEPATH Homepage -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CODEPATH — Learn HTML, CSS &amp; JavaScript Interactively</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/homepage.css" />
+</head>
+<body data-root="." data-page="home">
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Tip Ticker -->
+  <div class="tip-ticker" role="region" aria-label="Web development quick tips">
+    <div class="container tip-ticker-inner">
+      <div class="tip-ticker-viewport">
+        <div class="tip-ticker-track" id="ticker-track">
+          <span class="tip-pill"><span class="tip-dot" aria-hidden="true"></span>HTML Tip: Always wrap primary page content inside a single &lt;main&gt; landmark.</span>
+          <span class="tip-pill"><span class="tip-dot" style="background:#FFD6A5;" aria-hidden="true"></span>CSS Tip: Use box-sizing: border-box so padding never breaks your card width.</span>
+          <span class="tip-pill"><span class="tip-dot" style="background:#CAFFBF;" aria-hidden="true"></span>JS Tip: Prefer addEventListener('click', fn) over inline onclick attributes.</span>
+          <span class="tip-pill"><span class="tip-dot" style="background:#FFF1C2;" aria-hidden="true"></span>A11y Tip: Keep body text contrast at 4.5:1 or higher against pastel surfaces.</span>
+          <span class="tip-pill" aria-hidden="true"><span class="tip-dot"></span>HTML Tip: Always wrap primary page content inside a single &lt;main&gt; landmark.</span>
+          <span class="tip-pill" aria-hidden="true"><span class="tip-dot" style="background:#FFD6A5;"></span>CSS Tip: Use box-sizing: border-box so padding never breaks your card width.</span>
+          <span class="tip-pill" aria-hidden="true"><span class="tip-dot" style="background:#CAFFBF;"></span>JS Tip: Prefer addEventListener('click', fn) over inline onclick attributes.</span>
+          <span class="tip-pill" aria-hidden="true"><span class="tip-dot" style="background:#FFF1C2;"></span>A11y Tip: Keep body text contrast at 4.5:1 or higher against pastel surfaces.</span>
+        </div>
+      </div>
+      <button type="button" class="ticker-pause-btn" id="ticker-pause-btn">⏸ Pause tips</button>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <!-- Cards -->
+    <section class="aeline-hero-section" aria-label="CODEPATH hero showcase">
+      <div class="aeline-hero-outer">
+        <div class="aeline-hero-frame">
+
+          <div class="hero-it-backdrop" aria-hidden="true"></div>
+          <div class="hero-it-veil" aria-hidden="true"></div>
+
+          <div class="aeline-hero-inner">
+            <!-- Lencana Kecil 3 Logo Utama -->
+            <div class="hero-eyebrow-pill">
+              <img src="assets/images/logos/html5-logo.svg" alt="HTML5" width="22" height="22" />
+              <img src="assets/images/logos/css3-logo.svg" alt="CSS3" width="22" height="22" />
+              <img src="assets/images/logos/javascript-logo.svg" alt="JavaScript" width="22" height="22" />
+              <span>Interactive Web Development Academy</span>
+            </div>
+
+            <!-- Tajuk Utama Berpusat Ala Aeline -->
+            <h1 class="aeline-hero-title" tabindex="-1">
+              Build the modern web<br />
+              <span class="aeline-hero-highlight">layer by layer</span>
+            </h1>
+
+            <p class="aeline-hero-sub">
+              Master <strong>HTML5</strong>, <strong>CSS3</strong>, and <strong>JavaScript</strong> through visual chapters,
+              a live browser code sandbox, instant quizzes, and hands-on website projects — designed for complete beginners.
+            </p>
+
+            <div class="aeline-cta-row">
+              <a class="aeline-btn-ghost" href="#living-demo">
+                View Live Demo
+              </a>
+              <a class="aeline-btn-primary" href="pages/auth/signup.html">
+                <span>Get Started Free</span>
+                <span class="aeline-cta-circle" aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="aeline-arc-stage" aria-label="Interactive preview of CODEPATH learning modules and tools">
+              <div class="aeline-arc-track">
+                <!-- Kad 1: HTML5 Basics -->
+                <a class="arc-card arc-pos-1" href="pages/learning/html/html-tutorial.html">
+                  <div class="arc-card-img">
+                    <img src="assets/images/banners/html-structure.jpg" alt="HTML5 Basics visual preview" width="320" height="180" />
+                  </div>
+                  <div class="arc-card-body">
+                    <span class="arc-card-tag">01 · HTML5</span>
+                    <strong>Semantic Structure</strong>
+                    <span class="arc-card-meta">5 Interactive Chapters</span>
+                  </div>
+                </a>
+
+                <!-- Kad 2: CSS3 Styling -->
+                <a class="arc-card arc-pos-2" href="pages/learning/css/css-tutorial.html">
+                  <div class="arc-card-img">
+                    <img src="assets/images/banners/css-styling.jpg" alt="CSS3 Styling visual preview" width="320" height="180" />
+                  </div>
+                  <div class="arc-card-body">
+                    <span class="arc-card-tag" style="background:var(--color-bg);">02 · CSS3</span>
+                    <strong>Layout &amp; Pastel UI</strong>
+                    <span class="arc-card-meta">Flexbox, Grid &amp; Glass</span>
+                  </div>
+                </a>
+
+                <!-- Kad 3: Live Playground -->
+                <a class="arc-card arc-card-peach arc-pos-3" href="pages/playground/html-playground.html">
+                  <div class="arc-mini-code" aria-hidden="true">
+                    <div class="arc-code-dots"><span></span><span></span><span></span></div>
+                    <code>&lt;h1&gt;Hello!&lt;/h1&gt;</code>
+                    <code>color: #111827;</code>
+                  </div>
+                  <div class="arc-card-body">
+                    <span class="arc-card-tag" style="background:#FFF;">LIVE SANDBOX</span>
+                    <strong>Code Playground</strong>
+                    <span class="arc-card-meta">Instant Preview · 0 Install</span>
+                  </div>
+                </a>
+
+                <a class="arc-card arc-card-featured arc-pos-4" href="pages/learning/project/build-website-tutorial.html">
+                  <div class="arc-card-img">
+                    <img src="assets/images/banners/onboarding-desk.jpg" alt="Build a Simple Website studio workspace" width="360" height="200" />
+                  </div>
+                  <div class="arc-card-body">
+                    <span class="arc-card-tag" style="background:var(--color-success); color:var(--color-success-ink);">CAPSTONE STUDIO</span>
+                    <strong>Build a Live Website</strong>
+                    <span class="arc-card-meta">Combine HTML + CSS + JS</span>
+                  </div>
+                </a>
+
+                <a class="arc-card arc-card-dark arc-pos-5" href="pages/quiz/html-quiz.html">
+                  <div class="arc-dark-top">
+                    <span class="arc-dark-pill">⚡ 40+ QUESTIONS</span>
+                    <strong class="arc-dark-title">Test Your Skills with Instant Quizzes</strong>
+                  </div>
+                  <div class="arc-dark-foot">
+                    <span>HTML · CSS · JS</span>
+                    <span aria-hidden="true">→</span>
+                  </div>
+                </a>
+
+                <!-- Kad 6: JS Fundamentals -->
+                <a class="arc-card arc-pos-6" href="pages/learning/javascript/js-tutorial.html">
+                  <div class="arc-card-img">
+                    <img src="assets/images/banners/js-interactivity.jpg" alt="JavaScript Fundamentals interactive preview" width="320" height="180" />
+                  </div>
+                  <div class="arc-card-body">
+                    <span class="arc-card-tag" style="background:var(--color-btn);">03 · JS ES6</span>
+                    <strong>DOM &amp; Live Logic</strong>
+                    <span class="arc-card-meta">Events, Forms &amp; State</span>
+                  </div>
+                </a>
+
+                <!-- Kad 7: Game Zone & Badges -->
+                <a class="arc-card arc-card-cyan arc-pos-7" href="pages/games/game-zone.html">
+                  <div class="arc-game-stat">
+                    <span class="arc-game-num">8</span>
+                    <span class="arc-game-label">Badges</span>
+                  </div>
+                  <div class="arc-card-body">
+                    <span class="arc-card-tag" style="background:#FFF;">GAME ZONE</span>
+                    <strong>Coding Arcade</strong>
+                    <span class="arc-card-meta">Speed Drills &amp; Streaks</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <p class="aeline-trust-line">
+              <span class="aeline-stars" aria-hidden="true">★★★★★</span>
+              <span>4 Guided Modules · 20 Visual Chapters · Free 1-Click Demo Login</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="voyage-quickstart-wrap">
+          <form class="voyage-quickstart-bar" id="quickstart-form" aria-label="Quick-start learning launcher">
+            <div class="qs-field">
+              <span class="qs-icon" aria-hidden="true">📘</span>
+              <div class="qs-control">
+                <label for="qs-module">Choose Module</label>
+                <select id="qs-module" name="module">
+                  <option value="html">01 · HTML5 Basics</option>
+                  <option value="css">02 · CSS3 Styling</option>
+                  <option value="javascript">03 · JS Fundamentals</option>
+                  <option value="project">04 · Build a Website</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="qs-divider" aria-hidden="true"></div>
+
+            <div class="qs-field">
+              <span class="qs-icon" aria-hidden="true">⚡</span>
+              <div class="qs-control">
+                <label for="qs-mode">Learning Mode</label>
+                <select id="qs-mode" name="mode">
+                  <option value="tutorial">Interactive Tutorial</option>
+                  <option value="playground">Live Code Playground</option>
+                  <option value="quiz">10-Question Quiz</option>
+                  <option value="game">Coding Game Zone</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="qs-divider" aria-hidden="true"></div>
+
+            <div class="qs-field">
+              <span class="qs-icon" aria-hidden="true">🎯</span>
+              <div class="qs-control">
+                <label for="qs-level">Skill Level</label>
+                <select id="qs-level" name="level">
+                  <option value="beginner">Complete Beginner</option>
+                  <option value="refresher">Refreshing Basics</option>
+                  <option value="builder">Ready to Build Site</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="qs-submit-btn" id="qs-go-btn">
+              <span>Start Learning</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="aeline-logo-strip" aria-label="Web technologies and standards taught on CODEPATH">
+      <div class="container">
+        <div class="logo-strip-row">
+          <div class="logo-strip-item">
+            <img src="assets/images/logos/html5-logo.svg" alt="HTML5" width="28" height="28" />
+            <span>HTML5</span>
+          </div>
+          <div class="logo-strip-item">
+            <img src="assets/images/logos/css3-logo.svg" alt="CSS3" width="28" height="28" />
+            <span>CSS3</span>
+          </div>
+          <div class="logo-strip-item">
+            <img src="assets/images/logos/javascript-logo.svg" alt="JavaScript" width="28" height="28" />
+            <span>JavaScript</span>
+          </div>
+          <div class="logo-strip-item">
+            <img src="assets/images/logos/dom-browser-logo.svg" alt="Live DOM" width="28" height="28" />
+            <span>Live DOM</span>
+          </div>
+          <div class="logo-strip-item">
+            <img src="assets/images/logos/vscode-logo.svg" alt="Code Editor" width="28" height="28" />
+            <span>Code Sandbox</span>
+          </div>
+          <div class="logo-strip-item">
+            <img src="assets/images/logos/responsive-logo.svg" alt="Responsive Design" width="28" height="28" />
+            <span>Responsive</span>
+          </div>
+          <div class="logo-strip-item">
+            <img src="assets/images/logos/w3c-a11y-logo.svg" alt="Web Accessibility" width="28" height="28" />
+            <span>Accessibility</span>
+          </div>
+          <div class="logo-strip-item">
+            <img src="assets/images/logos/netlify-deploy-logo.svg" alt="Web Deploy" width="28" height="28" />
+            <span>Web Deploy</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Badges -->
+    <section class="section aeline-about-section" id="about">
+      <div class="container">
+        <div class="aeline-about-header">
+          <p class="aeline-eyebrow">• ABOUT CODEPATH</p>
+          <h2 class="aeline-editorial-title">
+            An interactive web studio<br />
+            designed to make coding
+            <span class="inline-icon-badge badge-cyan" aria-hidden="true">&lt;/&gt;</span>
+            visual<br />
+            <span class="editorial-muted">and</span>
+            <span class="inline-icon-badge badge-butter" aria-hidden="true">⚡</span>
+            <span class="editorial-muted">hands-on from day one</span>
+          </h2>
+        </div>
+
+        <!-- Grid Bento 3-Lajur Ala Aeline -->
+        <div class="aeline-bento-grid">
+
+          <article class="aeline-bento-visual card-hover">
+            <img
+              src="assets/images/banners/onboarding-desk.jpg"
+              alt="3D pastel glass student coding desk with floating browser cards"
+              class="bento-bg-photo"
+              width="640"
+              height="480"
+              loading="lazy"
+            />
+            <div class="bento-visual-top">
+              <span class="bento-brand-pill">&lt;/&gt; CODEPATH</span>
+              <span class="bento-mini-icon" aria-hidden="true">✦</span>
+            </div>
+            <div class="bento-visual-float-card">
+              <strong class="bento-big-num">20+</strong>
+              <p>Guided interactive chapters across HTML5, CSS3, JavaScript &amp; your first live website.</p>
+            </div>
+          </article>
+
+          <!-- Lajur 2: Kad Komitmen 100% Hands-On -->
+          <article class="aeline-bento-glass card-hover">
+            <div>
+              <span class="bento-kicker">Built for Complete Beginners</span>
+              <strong class="bento-big-num">100%</strong>
+            </div>
+            <div class="bento-logo-stack" aria-hidden="true">
+              <img src="assets/images/logos/html5-logo.svg" alt="" width="38" height="38" />
+              <img src="assets/images/logos/css3-logo.svg" alt="" width="38" height="38" />
+              <img src="assets/images/logos/javascript-logo.svg" alt="" width="38" height="38" />
+              <img src="assets/images/logos/dom-browser-logo.svg" alt="" width="38" height="38" />
+            </div>
+            <p class="bento-quote">
+              “Every lesson pairs clear diagrams and short videos with a live browser editor so you learn by building, not just memorizing syntax.”
+            </p>
+          </article>
+
+          <div class="aeline-bento-stack">
+            <article class="aeline-bento-accent card-hover">
+              <span class="bento-kicker">Live Browser Sandbox</span>
+              <strong class="bento-big-num">0 Install</strong>
+              <p>Edit HTML, CSS &amp; JavaScript side by side with instant preview and live console output.</p>
+            </article>
+
+            <article class="aeline-bento-dark card-hover">
+              <div>
+                <span class="bento-dark-label">Badges &amp; Quizzes</span>
+                <p class="bento-dark-sub">40+ quiz questions &amp; coding arcade</p>
+              </div>
+              <strong class="bento-dark-num">8+</strong>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Layer Demo -->
+    <section class="section section-soft" id="living-demo">
+      <div class="container">
+        <div class="bento-glass-shell">
+          <div class="living-split-grid">
+
+            <div>
+              <span class="badge badge-component">Try It Live · No Login Needed</span>
+              <h2 class="section-title" style="margin-bottom:0.5rem;">
+                Watch a webpage come alive layer by layer.
+              </h2>
+              <p style="color:var(--color-ink-muted); margin:0 0 1.25rem; font-size:0.96rem;">
+                Click the 4 tabs inside the Living Browser to see how HTML, CSS, and JavaScript work together — then follow this simple loop to learn:
+              </p>
+
+              <div class="steps-orbs-grid">
+                <div class="step-glass-card card-hover">
+                  <span class="step-glass-orb card-icon" style="width:46px; height:46px; font-size:0.9rem;">01</span>
+                  <div>
+                    <strong style="display:block; font-family:var(--font-heading); font-size:0.96rem;">Enter Studio</strong>
+                    <span style="font-size:0.83rem; color:var(--color-ink-muted);">Create a free account or use <strong>1-Click Demo Login</strong> on our Lamp Login screen.</span>
+                  </div>
+                </div>
+
+                <div class="step-glass-card card-hover">
+                  <span class="step-glass-orb card-icon" style="width:46px; height:46px; font-size:0.9rem; background:radial-gradient(circle at 30% 28%, #FFF, #FFD6A5 65%, #FED8EC);">02</span>
+                  <div>
+                    <strong style="display:block; font-family:var(--font-heading); font-size:0.96rem;">Read &amp; Watch</strong>
+                    <span style="font-size:0.83rem; color:var(--color-ink-muted);">Explore bite-sized chapters with visual diagrams and short video walkthroughs.</span>
+                  </div>
+                </div>
+
+                <div class="step-glass-card card-hover">
+                  <span class="step-glass-orb card-icon" style="width:46px; height:46px; font-size:0.9rem; background:radial-gradient(circle at 30% 28%, #FFF, #FFF1C2 65%, #FFD6A5);">03</span>
+                  <div>
+                    <strong style="display:block; font-family:var(--font-heading); font-size:0.96rem;">Try Live Code</strong>
+                    <span style="font-size:0.83rem; color:var(--color-ink-muted);">Click <em>Try in Playground</em> to edit real HTML, CSS &amp; JS with instant visual preview.</span>
+                  </div>
+                </div>
+
+                <div class="step-glass-card card-hover">
+                  <span class="step-glass-orb card-icon" style="width:46px; height:46px; font-size:0.9rem; background:radial-gradient(circle at 30% 28%, #FFF, #CAFFBF 65%, #B7EDF7);">04</span>
+                  <div>
+                    <strong style="display:block; font-family:var(--font-heading); font-size:0.96rem;">Quiz &amp; Ship Site</strong>
+                    <span style="font-size:0.83rem; color:var(--color-ink-muted);">Pass 10-question quizzes, play coding games, unlock 8 badges &amp; launch your site!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="living-browser" aria-label="Interactive 4-layer website builder demonstration">
+              <div class="browser-chrome">
+                <div class="window-dots" aria-hidden="true">
+                  <span class="window-dot red"></span>
+                  <span class="window-dot yellow"></span>
+                  <span class="window-dot green"></span>
+                </div>
+                <div class="browser-url">
+                  <span>https://codepath.edu/my-first-site</span>
+                  <span style="color:#14532D; font-weight:700;">LIVE</span>
+                </div>
+                <button type="button" class="mode-switch-btn" id="living-mode-btn" aria-pressed="false">
+                  &lt;/&gt; Inspect Code
+                </button>
+              </div>
+
+              <div class="layer-tabs" role="tablist" aria-label="Website construction layers">
+                <button type="button" role="tab" class="layer-tab" data-layer-btn="html" aria-selected="false">1. HTML</button>
+                <button type="button" role="tab" class="layer-tab" data-layer-btn="css" aria-selected="true">2. + CSS</button>
+                <button type="button" role="tab" class="layer-tab" data-layer-btn="js" aria-selected="false">3. + JS</button>
+                <button type="button" role="tab" class="layer-tab" data-layer-btn="ship" aria-selected="false">4. Ship It!</button>
+              </div>
+
+              <div class="living-stage" id="living-stage" data-layer="css"></div>
+
+              <div class="living-code-view" id="living-code-view" hidden>
+                <pre id="living-code-pre"></pre>
+              </div>
+
+              <div class="living-caption-bar">
+                <span id="living-caption-text">Click each layer tab above to watch how a real webpage comes together!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customize Studio -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="analogy-grid" style="margin-bottom:2.25rem;">
+          <div>
+            <span class="badge badge-btn">About Web Development</span>
+            <h2 class="section-title">Think of a website like building an interactive studio house.</h2>
+            <p style="color:var(--color-ink-muted); margin-bottom:1.25rem;">
+              Select each pillar below to highlight how browsers assemble structure, visual style, and interactive behavior:
+            </p>
+            <div class="analogy-btn-list">
+              <button type="button" class="analogy-btn" data-analogy="html" aria-pressed="true">
+                <strong style="font-family:var(--font-heading);">1. HTML — Walls, Rooms &amp; Blueprint</strong>
+                <span style="display:block; font-size:0.88rem; color:var(--color-ink-muted);">Defines headings, navigation, images, forms, and semantic landmarks.</span>
+              </button>
+              <button type="button" class="analogy-btn" data-analogy="css" aria-pressed="false">
+                <strong style="font-family:var(--font-heading);">2. CSS — Pastel Paint, Layout &amp; Responsive Fit</strong>
+                <span style="display:block; font-size:0.88rem; color:var(--color-ink-muted);">Controls colors, fonts, Grid/Flexbox alignment, and mobile responsiveness.</span>
+              </button>
+              <button type="button" class="analogy-btn" data-analogy="js" aria-pressed="false">
+                <strong style="font-family:var(--font-heading);">3. JavaScript — Smart Switches, Lamps &amp; Motion</strong>
+                <span style="display:block; font-size:0.88rem; color:var(--color-ink-muted);">Handles clicks, live validation, quizzes, animations, and saved data.</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="studio-house-card">
+            <svg viewBox="0 0 460 250" role="img" aria-label="Interactive architectural diagram of a web studio house" style="width:100%; margin-bottom:1rem;">
+              <rect width="460" height="250" rx="16" fill="#FFF6FB" stroke="rgba(17,24,39,0.15)" stroke-width="2"/>
+              <g id="svg-house-structure" style="transition:opacity 200ms ease;">
+                <polygon points="230,24 68,104 392,104" fill="#FFD6A5" stroke="#111827" stroke-width="2.5"/>
+                <text x="230" y="82" text-anchor="middle" font-family="monospace" font-weight="700" font-size="13" fill="#111827">&lt;header&gt; Roof</text>
+              </g>
+              <rect id="svg-house-paint" x="92" y="104" width="276" height="122" fill="#B7EDF7" stroke="#111827" stroke-width="2.5" style="transition:fill 220ms ease;"/>
+              <g id="svg-house-lights" fill="#FFF1C2" stroke="#111827" stroke-width="2" style="transition:fill 220ms ease;">
+                <rect x="118" y="126" width="66" height="52" rx="8"/>
+                <rect x="276" y="126" width="66" height="52" rx="8"/>
+              </g>
+              <rect x="206" y="142" width="48" height="84" rx="8" fill="#CAFFBF" stroke="#111827" stroke-width="2"/>
+              <circle cx="244" cy="184" r="4" fill="#111827"/>
+              <text x="151" y="156" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#111827">CSS Grid</text>
+              <text x="309" y="156" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#111827">JS Events</text>
+            </svg>
+            <div id="analogy-explanation" class="status-banner"></div>
+          </div>
+        </div>
+
+        <figure class="visual-glass-frame" style="margin:0; padding:0.75rem;">
+          <img
+            src="assets/images/homepage/web-trio-diagram.svg"
+            alt="Infographic illustrating how HTML skeleton, CSS visual styling, and JavaScript live logic combine to build a complete website"
+            width="720"
+            height="340"
+            style="width:100%;"
+            loading="lazy"
+          />
+          <figcaption style="margin-top:0.65rem; font-size:0.86rem; color:var(--color-ink-subtle); text-align:center;">
+            Figure 1: How HTML structure, CSS visual design, and JavaScript logic collaborate inside every webpage.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Cards -->
+    <section class="section section-pink">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-white">Core Web Languages</span>
+          <h2 class="section-title">Meet the three languages powering every modern website.</h2>
+          <p style="margin:0; color:var(--color-ink-muted);">
+            Hover any glass card or click <strong>Peek Sample Code</strong> to inspect real syntax before entering the full tutorial.
+          </p>
+        </div>
+
+        <div class="trio-grid">
+          <!-- Kad 1: HTML -->
+          <article class="card card-hover lang-card">
+            <div class="lang-front">
+              <div class="lang-banner-thumb">
+                <img src="assets/images/banners/html-structure.jpg" alt="3D pastel glass wireframe blocks representing HTML webpage structure" width="640" height="360" loading="lazy" />
+              </div>
+              <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.65rem;">
+                <div style="display:flex; align-items:center; gap:0.55rem;">
+                  <img src="assets/images/logos/html5-logo.svg" alt="HTML5 Logo" width="40" height="40" class="card-icon" />
+                  <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:700; color:var(--color-ink-muted);">01 · STRUCTURE</span>
+                </div>
+                <span class="badge badge-component">5 Chapters</span>
+              </div>
+              <h3 style="font-size:1.35rem; margin-bottom:0.4rem;">HTML5 Basics</h3>
+              <p style="color:var(--color-ink-muted); font-size:0.93rem; margin:0;">
+                HyperText Markup Language structures every webpage using semantic landmarks, accessible headings, images, videos, tables, and forms.
+              </p>
+            </div>
+            <div class="lang-back" hidden>
+              <div class="code-window">
+                <div class="code-window-bar"><span>index.html</span></div>
+                <pre><code>&lt;main&gt;
+  &lt;h1&gt;Hello Web!&lt;/h1&gt;
+  &lt;img src="hero.svg"
+       alt="Banner" /&gt;
+&lt;/main&gt;</code></pre>
+              </div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+              <button type="button" class="btn btn-sm btn-white" data-flip-card>&lt;/&gt; Peek Sample Code</button>
+              <a class="btn btn-sm" href="pages/learning/html/html-tutorial.html">HTML Tutorial →</a>
+            </div>
+          </article>
+
+          <!-- Kad 2: CSS -->
+          <article class="card card-hover lang-card">
+            <div class="lang-front">
+              <div class="lang-banner-thumb">
+                <img src="assets/images/banners/css-styling.jpg" alt="3D pastel glass color swatches and fluid layout cards representing CSS3 styling" width="640" height="360" loading="lazy" />
+              </div>
+              <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.65rem;">
+                <div style="display:flex; align-items:center; gap:0.55rem;">
+                  <img src="assets/images/logos/css3-logo.svg" alt="CSS3 Logo" width="40" height="40" class="card-icon" />
+                  <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:700; color:var(--color-ink-muted);">02 · DESIGN</span>
+                </div>
+                <span class="badge">5 Chapters</span>
+              </div>
+              <h3 style="font-size:1.35rem; margin-bottom:0.4rem;">CSS3 Styling</h3>
+              <p style="color:var(--color-ink-muted); font-size:0.93rem; margin:0;">
+                Cascading Style Sheets control color palettes, glassmorphism, typography, the Box Model, Flexbox &amp; Grid layouts, and mobile screens.
+              </p>
+            </div>
+            <div class="lang-back" hidden>
+              <div class="code-window">
+                <div class="code-window-bar"><span>style.css</span></div>
+                <pre><code>.glass-card {
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(18px);
+  display: grid;
+  gap: 1rem;
+}</code></pre>
+              </div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+              <button type="button" class="btn btn-sm btn-white" data-flip-card>&lt;/&gt; Peek Sample Code</button>
+              <a class="btn btn-sm" href="pages/learning/css/css-tutorial.html">CSS Tutorial →</a>
+            </div>
+          </article>
+
+          <!-- Kad 3: JavaScript -->
+          <article class="card card-hover lang-card">
+            <div class="lang-front">
+              <div class="lang-banner-thumb">
+                <img src="assets/images/banners/js-interactivity.jpg" alt="3D pastel glass interactive browser toggles and logic streams representing JavaScript" width="640" height="360" loading="lazy" />
+              </div>
+              <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.65rem;">
+                <div style="display:flex; align-items:center; gap:0.55rem;">
+                  <img src="assets/images/logos/javascript-logo.svg" alt="JavaScript Logo" width="40" height="40" class="card-icon" />
+                  <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:700; color:var(--color-ink-muted);">03 · LOGIC</span>
+                </div>
+                <span class="badge badge-success">5 Chapters</span>
+              </div>
+              <h3 style="font-size:1.35rem; margin-bottom:0.4rem;">JavaScript Fundamentals</h3>
+              <p style="color:var(--color-ink-muted); font-size:0.93rem; margin:0;">
+                JavaScript powers dynamic websites — responding to clicks and keyboard input, updating DOM elements live, validating forms, and saving user state.
+              </p>
+            </div>
+            <div class="lang-back" hidden>
+              <div class="code-window">
+                <div class="code-window-bar"><span>app.js</span></div>
+                <pre><code>const btn = document
+  .querySelector('#run');
+btn.addEventListener('click', () =&gt; {
+  btn.textContent = 'Done ✓';
+});</code></pre>
+              </div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.55rem;">
+              <button type="button" class="btn btn-sm btn-white" data-flip-card>&lt;/&gt; Peek Sample Code</button>
+              <a class="btn btn-sm" href="pages/learning/javascript/js-tutorial.html">JS Tutorial →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Status Banner -->
+    <section class="section section-soft" id="learning-path">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-component">Structured Learning Path</span>
+          <h2 class="section-title">Four clear stages from zero to shipping your own website.</h2>
+          <p style="margin:0; color:var(--color-ink-muted);">
+            Click any stage below (or press your <kbd>←</kbd> <kbd>→</kbd> arrow keys) to preview the module artwork and all 5 guided chapters:
+          </p>
+        </div>
+
+        <div class="track-selector" role="tablist" aria-label="CODEPATH 4-stage curriculum">
+          <button type="button" role="tab" class="track-step-btn" data-track-module="html" aria-selected="true">
+            <img src="assets/images/logos/html5-logo.svg" alt="" width="38" height="38" />
+            <div>
+              <span style="font-family:var(--font-mono); font-size:0.74rem; font-weight:700;">STAGE 01</span>
+              <strong style="display:block; font-family:var(--font-heading); font-size:1rem;">HTML Basics</strong>
+            </div>
+          </button>
+          <button type="button" role="tab" class="track-step-btn" data-track-module="css" aria-selected="false" tabindex="-1">
+            <img src="assets/images/logos/css3-logo.svg" alt="" width="38" height="38" />
+            <div>
+              <span style="font-family:var(--font-mono); font-size:0.74rem; font-weight:700;">STAGE 02</span>
+              <strong style="display:block; font-family:var(--font-heading); font-size:1rem;">CSS Styling</strong>
+            </div>
+          </button>
+          <button type="button" role="tab" class="track-step-btn" data-track-module="javascript" aria-selected="false" tabindex="-1">
+            <img src="assets/images/logos/javascript-logo.svg" alt="" width="38" height="38" />
+            <div>
+              <span style="font-family:var(--font-mono); font-size:0.74rem; font-weight:700;">STAGE 03</span>
+              <strong style="display:block; font-family:var(--font-heading); font-size:1rem;">JS Fundamentals</strong>
+            </div>
+          </button>
+          <button type="button" role="tab" class="track-step-btn" data-track-module="project" aria-selected="false" tabindex="-1">
+            <img src="assets/images/logos/netlify-deploy-logo.svg" alt="" width="38" height="38" />
+            <div>
+              <span style="font-family:var(--font-mono); font-size:0.74rem; font-weight:700;">STAGE 04</span>
+              <strong style="display:block; font-family:var(--font-heading); font-size:1rem;">Build a Website</strong>
+            </div>
+          </button>
+        </div>
+
+        <div class="track-detail-panel" id="track-detail-host" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="card card-component" style="padding:clamp(1.4rem, 3vw, 2.2rem);">
+          <div class="bugfix-grid">
+            <div>
+              <span class="badge badge-white">30-Second Mini Challenge</span>
+              <h2 style="font-size:1.75rem; margin-block:0.65rem 0.5rem;">Can you fix this broken CTA button?</h2>
+              <p style="margin:0 0 0.75rem;">
+                Right now the button on the right has <code>padding: 0</code> and no background fill, making it cramped and hard to spot. Pick the best CSS rule below to repair it:
+              </p>
+
+              <div class="code-window" style="margin-bottom:0.85rem;">
+                <div class="code-window-bar"><span>button-fix.css</span></div>
+                <pre><code id="bugfix-code-slot">background: transparent; padding: 0px; border: 2px dashed red;</code></pre>
+              </div>
+
+              <div class="fix-option-row">
+                <button type="button" class="btn btn-sm btn-white" data-bug-choice="lowcontrast">
+                  Option A: Pale yellow text on yellow
+                </button>
+                <button type="button" class="btn btn-sm" data-bug-choice="correct">
+                  Option B: #FFF1C2 fill + 12px 20px padding + crisp border
+                </button>
+                <button type="button" class="btn btn-sm btn-white" data-bug-choice="hidden">
+                  Option C: display: none
+                </button>
+              </div>
+
+              <div id="bugfix-feedback" class="status-banner" hidden></div>
+            </div>
+
+            <div class="buggy-preview-card">
+              <div>
+                <span class="badge" style="margin-bottom:0.65rem;">Live Element Preview</span>
+                <h3 style="margin-bottom:0.35rem;">Subscribe to Web Tips</h3>
+                <p style="color:var(--color-ink-muted); font-size:0.92rem; margin:0;">
+                  Watch the button below transform as soon as you apply the right CSS declaration:
+                </p>
+              </div>
+              <div style="padding:1.35rem; background:rgba(255,246,251,0.9); border:1px solid rgba(17,24,39,0.12); border-radius:var(--radius-md); text-align:center;">
+                <button type="button" class="buggy-target-btn" id="buggy-target-btn">
+                  Join Weekly Coding Lab →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="bento-glass-shell" style="text-align:center; padding:2.85rem 1.5rem;">
+          <span class="badge badge-success" style="margin-bottom:0.75rem;">Free Interactive Demo Account Included</span>
+          <h2 style="font-size:clamp(1.75rem, 3.2vw, 2.5rem); margin-bottom:0.65rem;">
+            Your first line of code is waiting.
+          </h2>
+          <p style="color:var(--color-ink-muted); max-width:54ch; margin:0 auto 1.5rem;">
+            Pull the lamp cord to sign in, track your progress across 20 interactive chapters, test code in the Playground, and earn all 8 developer badges.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.85rem;">
+            <a class="btn btn-lg" href="pages/auth/signup.html">Create Student Account →</a>
+            <a class="btn btn-lg btn-brand" href="pages/auth/login.html">Try 1-Click Demo Login 💡</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/homepage.js"></script>
+</body>
+</html>
+
